@@ -1,0 +1,42 @@
+{%- comment -%}
+A conference programme from _data/programme/<id>.yml, which
+scripts/fetch_programme.py writes from the organisers' timetable sheet.
+Use on a conference page:  {% include programme.html id="acmc2026" %}
+Day headings are <h3>, for a page that puts this under "## Programme".
+{%- endcomment -%}
+{%- assign prog = site.data.programme[include.id] -%}
+{%- if prog %}
+<p>Parallel sessions are listed under the same time slot, each with its room. <a href="{{ prog.source }}">Latest schedule</a> (the organisers' timetable).</p>
+<p class="meta">The programme may change before and during the conference. Last updated {{ prog.updated | date: "%-d %B %Y" }}.</p>
+<nav class="programme-days"><ul>
+{%- for day in prog.days %}<li><a href="#programme-{{ day.date }}">{{ day.label }}</a></li>{% endfor -%}
+</ul></nav>
+{%- for day in prog.days %}
+<h3 id="programme-{{ day.date }}">{{ day.label }}</h3>
+{%- for slot in day.slots %}
+<section class="programme-slot{% if slot.plenary %} plenary{% endif %}">
+<p class="programme-time">{{ slot.time | escape }}</p>
+<div class="programme-sessions">
+{%- for s in slot.sessions %}
+<div class="programme-session{% if s.break %} break{% endif %}">
+<p class="programme-title"><strong>{{ s.title | escape }}</strong>{% if s.kind %} <span class="meta">({{ s.kind | escape }})</span>{% endif %}</p>
+{%- if s.room or s.chair %}
+<p class="meta">{% if s.room %}{{ s.room | escape }}{% endif %}{% if s.room and s.chair %} · {% endif %}{% if s.chair %}Chair: {{ s.chair | escape }}{% endif %}</p>
+{%- endif %}
+{%- for n in s.notes %}
+<p class="programme-note">{{ n | escape }}</p>
+{%- endfor %}
+{%- if s.items %}
+<ul class="programme-items">
+{%- for i in s.items %}
+<li><span class="programme-item-time">{{ i.time }}</span> <span>{% if i.authors %}{{ i.title | escape }} <span class="meta">– {{ i.authors | array_to_sentence_string: "and" | escape }}</span>{% else %}<span class="meta">{{ i.title | escape }}</span>{% endif %} <span class="meta">({{ i.minutes }} min)</span></span></li>
+{%- endfor %}
+</ul>
+{%- endif %}
+</div>
+{%- endfor %}
+</div>
+</section>
+{%- endfor %}
+{%- endfor %}
+{%- endif %}

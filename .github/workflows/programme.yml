@@ -1,0 +1,46 @@
+name: Update conference programme from the organisers' sheet
+
+# Fetches the timetable sheet named by `programme_sheet:` in each current
+# conference's front matter (scripts/fetch_programme.py) and, when the
+# programme has changed, opens or updates a pull request for a person to check
+# and merge. Conferences whose end_date has passed are skipped, so this goes
+# quiet after each conference until the next one adds a sheet.
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # every three hours (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: programme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Fetch the programme
+        run: |
+          pip install openpyxl pyyaml
+          python3 scripts/fetch_programme.py --report "$RUNNER_TEMP/programme-report.md"
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: programme-update
+          delete-branch: true
+          commit-message: |
+            Conference programme: update from the organisers' timetable
+
+            The organisers changed their timetable sheet; this brings the
+            website's programme into line (scripts/fetch_programme.py).
+          title: "Conference programme: update from the organisers' timetable"
+          body-path: ${{ runner.temp }}/programme-report.md
+          add-paths: _data/programme/

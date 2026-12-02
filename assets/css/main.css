@@ -123,3 +123,21 @@ body > footer a { color: inherit; }
 @media (max-width: 576px) {
   .content th, .content td { padding-inline: 0.35rem; }
 }
+
+/* Conference programme (_includes/programme.html, from _data/programme/) */
+.programme-days ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; padding: 0; }
+.programme-days li { list-style: none; padding: 0; }
+.programme-slot { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1rem; padding-block: 0.75rem; border-top: 1px solid var(--pico-muted-border-color); margin: 0; }
+.programme-time { font-weight: 600; margin: 0; font-variant-numeric: tabular-nums; }
+.programme-session + .programme-session { margin-top: 1rem; }
+.programme-session p { margin-bottom: 0.25rem; }
+.programme-session .meta { margin-top: 0; }
+.programme-slot.plenary { background: var(--acma-tint); padding-inline: 0.5rem; }
+.programme-session.break .programme-title { color: var(--pico-muted-color); }
+.programme-items { padding: 0; margin: 0.35rem 0 0; }
+.programme-items li { list-style: none; display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.5rem; margin-bottom: 0.3rem; }
+.programme-item-time { color: var(--pico-muted-color); font-variant-numeric: tabular-nums; }
+@media (max-width: 576px) {
+  .programme-slot { grid-template-columns: 1fr; }
+  .programme-time { margin-bottom: 0.35rem; }
+}
