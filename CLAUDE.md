@@ -19,6 +19,13 @@ and CSS live in this repo (Pico CSS plus `assets/css/main.css`).
 - Always run `python3 scripts/check_contributions.py` before committing
   entries. CI runs it on PRs and before deploys.
 
+## Conference programme
+
+- An upcoming conference's programme is generated from the organisers' Google
+  Sheet by `scripts/fetch_programme.py` into `_data/programme/<id>.yml`, and
+  a scheduled workflow opens PRs when it changes. See
+  `docs/conference-programme.md`.
+
 ## Conventions
 
 - Record what you find in an issue: a lost programme or schedule, a name or
