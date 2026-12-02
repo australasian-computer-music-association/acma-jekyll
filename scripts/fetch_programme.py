@@ -20,7 +20,9 @@ per day ("MONDAY 7 DECEMBER 2026 (8:45am – 6:00pm)"), a "Time" row naming the
 rooms, then one row per time slot with a cell per room. A cell is a session
 (title, "Chair: …", then lines like "11:00am  Title – Author; Author (20 min)")
 or a single item such as an installation. A row whose only public cell is in
-the first room column is for all delegates (keynote, breaks, AGM).
+the first room column is for all delegates (keynote, breaks, AGM) and is
+placed in that room, unless it's a break or after the day's hours (the dinner),
+whose cells say where they are.
 
 Crew rostering (setup, packdown, AV support, walking guides) is left off the
 public page. Lines the script can't place, and item times that fall outside
@@ -242,8 +244,13 @@ class Parser:
                     if s:
                         found.append((col, s))
             plenary = len(found) == 1 and found[0][0] == 1 and a
+            # All-delegate sessions are in the first room, except breaks (whose
+            # cell names their own place) and anything after the day's hours
+            # (the dinner), which is elsewhere.
+            day_end = slot_range(day.get("hours", ""))[1]
+            after_hours = day_end is not None and slot_times[0] is not None and slot_times[0] >= day_end
             for col, s in found:
-                if not plenary:
+                if not plenary or not (s.get("break") or after_hours):
                     if col in rooms:
                         s = {"title": s["title"], "room": rooms[col], **{k: v for k, v in s.items() if k != "title"}}
                     else:

@@ -6,6 +6,7 @@ Day headings are <h3>, for a page that puts this under "## Programme".
 {%- endcomment -%}
 {%- assign prog = site.data.programme[include.id] -%}
 {%- if prog %}
+<p>Parallel sessions are listed under the same time slot, each with its room. <a href="{{ prog.source }}">Latest schedule</a> (the organisers' timetable).</p>
 <p class="meta">The programme may change before and during the conference. Last updated {{ prog.updated | date: "%-d %B %Y" }}.</p>
 <nav class="programme-days"><ul>
 {%- for day in prog.days %}<li><a href="#programme-{{ day.date }}">{{ day.label }}</a></li>{% endfor -%}

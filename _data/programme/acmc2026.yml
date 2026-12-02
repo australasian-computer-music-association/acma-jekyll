@@ -10,16 +10,19 @@ days:
   - time: 8:45–9:15am
     sessions:
     - title: Arrival / Registration
+      room: Nickson Room (434), Building 51
     plenary: true
   - time: 9:15–9:30am
     sessions:
     - title: Conference Introduction & Acknoweldgement of Country
+      room: Nickson Room (434), Building 51
       notes:
       - Associate Professor Eve Klein
     plenary: true
   - time: 9:30am–10:30am
     sessions:
     - title: 'Keynote: Dr Leah Barklay'
+      room: Nickson Room (434), Building 51
       chair: Associate Professor Eve Klein
     plenary: true
   - time: 10:30am–11:00am
@@ -269,16 +272,19 @@ days:
   - time: 8:45–9:15am
     sessions:
     - title: Arrival / Registration
+      room: Nickson Room (434), Building 51
     plenary: true
   - time: 9:15–9:30am
     sessions:
     - title: Conference Admin & Acknoweldgement of Country
+      room: Nickson Room (434), Building 51
       notes:
       - Eve Klein
     plenary: true
   - time: 9:30am–10:30am
     sessions:
     - title: 'Keynote: Associate Professor Donna Hewitt'
+      room: Nickson Room (434), Building 51
       chair: Associate Professor Eve Klein
     plenary: true
   - time: 10:30am–11:00am
@@ -428,5 +434,6 @@ days:
   - time: 4:00pm–5:00pm
     sessions:
     - title: ACMA AGM
+      room: Nickson Room (434), Building 51
       chair: Dr Mark Oliveiro
     plenary: true
