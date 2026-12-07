@@ -300,7 +300,7 @@ class Parser:
 
 def slugify(text):
     """Jekyll's default `slugify`: runs of anything but letters, marks and digits become '-'."""
-    return re.sub(r"[^\w]+|_+", "-", text).strip("-").lower()
+    return re.sub(r"[\W_]+", "-", text).strip("-").lower()
 
 
 def check_abstracts(conf_id, days, warn):
