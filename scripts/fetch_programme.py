@@ -50,7 +50,10 @@ EXPORT_URL = "https://docs.google.com/spreadsheets/d/{id}/export?format=xlsx"
 DAY = re.compile(r"^(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY)\s+(\d{1,2})\s+(\w+)\s+(\d{4})"
                  r"\s*(?:\((.*)\))?", re.I)
 TIME = r"\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?"
-ITEM = re.compile(rf"^({TIME})\s+(.*?)\s*\((\d+)\s*min\)\s*$", re.I)
+# Anything after "(20 min)", such as "w guest performers …", is kept as the item's note.
+ITEM = re.compile(rf"^({TIME})\s+(.*?)\s*\((\d+)\s*min\)[\s.]*(.*?)\s*$", re.I)
+# A line with no time: usually a paper left behind when it moved to another session.
+UNTIMED = re.compile(r"^(.+? – .+?)\s*\((\d+)\s*min\)[\s.]*$", re.I)
 RANGE = re.compile(rf"\(\s*({TIME})\s*[–-]\s*({TIME})\s*\)", re.I)
 CHAIR = re.compile(r"^Chair:\s*(.+)$", re.I)
 # Cells and lines for the crew, not delegates.
@@ -120,6 +123,7 @@ class Parser:
     def __init__(self, conference):
         self.conference = conference
         self.warnings = []
+        self.timed = set()   # titles of every timed item in the sheet, from a first pass
 
     def warn(self, where, msg):
         self.warnings.append(f"{where}: {msg}")
@@ -145,22 +149,29 @@ class Parser:
             title = one.group(1).capitalize()
             items.append(self.item(m.group(1), one.group(2), one.group(3)))
         session["title"] = title
+        crew = False
         for line in lines[1:]:
-            if CREW_LINE.match(line):
+            # A crew line, and a bracketed aside straight after one ("(JE 3pm departure).")
+            if CREW_LINE.match(line) or crew and re.fullmatch(r"\(.*\)\.?", line):
+                crew = True
                 continue
+            crew = False
             c = CHAIR.match(line)
             i = ITEM.match(line)
+            u = UNTIMED.match(line)
             if c:
                 session["chair"] = c.group(1)
             elif i:
-                items.append(self.item(i.group(1), i.group(2), i.group(3)))
+                items.append(self.item(i.group(1), i.group(2), i.group(3), i.group(4)))
+            elif u and self.item_title(u.group(1)) in self.timed:
+                self.warn(where, f"left out {line!r}: it has no time and is scheduled elsewhere")
             else:
                 rest.append(line)
         if BREAK.search(title):
             session["break"] = True
         if items:
             session["items"] = items
-            self.check_times(items, start, end, f"{where}, {title}")
+            self.check_times(items, (start, end), slot, f"{where}, {title}")
             leftover = [l for l in rest if l]
             if leftover:
                 self.warn(where, f"lines not understood, shown as notes: {leftover}")
@@ -175,32 +186,56 @@ class Parser:
             session["notes"] = notes
         return session
 
-    def item(self, time, text, mins):
-        time = re.sub(r"\s+", "", time).lower()
+    @staticmethod
+    def split_item(text):
         title, sep, who = text.rpartition(" – ")
-        if not sep:
-            title, who = text, ""
+        return (title, who) if sep else (text, "")
+
+    def item_title(self, text):
+        return clean(self.split_item(text)[0]).lower()
+
+    def item(self, time, text, mins, note=""):
+        time = re.sub(r"\s+", "", time).lower()
+        title, who = self.split_item(text)
         item = {"time": time, "title": clean(title)}
         authors = [clean(a) for a in who.split(";") if clean(a)]
         if authors:
             item["authors"] = authors
         item["minutes"] = int(mins)
+        if note:
+            item["note"] = clean(note)
         return item
 
-    def check_times(self, items, start, end, where):
+    def check_times(self, items, session, slot, where):
+        def inside(t, rng):
+            return (rng[0] is None or t >= rng[0]) and (rng[1] is None or t <= rng[1])
+        start, end = session
         prev = None
         for it in items:
             t = minutes(it["time"])
             if t is None:
                 self.warn(where, f"can't read time {it['time']!r}")
                 continue
-            if start is not None and t < start or end is not None and t > end:
+            if not inside(t, session):
+                # "11:45pm" in a morning session: if only the other half of the
+                # day fits the session (or its time slot), read it that way.
+                flipped = (t + 720) % 1440
+                if inside(flipped, session) or inside(flipped, slot):
+                    fixed = it["time"].replace("am", "\0").replace("pm", "am").replace("\0", "pm")
+                    self.warn(where, f"read {it['time']} {it['title']!r} as {fixed}")
+                    it["time"], t = fixed, flipped
+            if not inside(t, session):
                 self.warn(where, f"{it['time']} {it['title']!r} is outside the session's time")
             elif prev is not None and t <= prev:
                 self.warn(where, f"{it['time']} {it['title']!r} doesn't come after the item before it")
             prev = t
 
     def parse(self, ws):
+        for row in ws.iter_rows(values_only=True):
+            for c in row:
+                for line in str(c or "").splitlines():
+                    if m := ITEM.match(clean(line)):
+                        self.timed.add(self.item_title(m.group(2)))
         rooms = {}       # column -> room name, from the first header row that names it
         days = []
         day = slot = None
@@ -263,6 +298,26 @@ class Parser:
         return days
 
 
+def slugify(text):
+    """Jekyll's default `slugify`: runs of anything but letters, marks and digits become '-'."""
+    return re.sub(r"[^\w]+|_+", "-", text).strip("-").lower()
+
+
+def check_abstracts(conf_id, days, warn):
+    """Warn about items with no entry in _data/abstracts/<id>.yml, if there is one,
+    so a title changed in the sheet doesn't silently lose its abstract."""
+    path = ROOT / "_data" / "abstracts" / f"{conf_id}.yml"
+    if not path.exists():
+        return
+    keys = {e["key"] for e in yaml.safe_load(path.read_text(encoding="utf-8")).get("programme", [])}
+    for day in days:
+        for slot in day["slots"]:
+            for s in slot["sessions"]:
+                for it in s.get("items", []):
+                    if it.get("authors") and slugify(it["title"]) not in keys:
+                        warn(day["label"], f"no abstract for {it['title']!r} (key {slugify(it['title'])!r})")
+
+
 def front_matter(path):
     text = path.read_text(encoding="utf-8")
     m = re.match(r"^---\n(.*?)\n---", text, re.S)
@@ -283,6 +338,7 @@ def run(conf_id, fm, xlsx, today):
     days = parser.parse(wb.worksheets[0])
     if not days or not any(d["slots"] for d in days):
         raise SystemExit(f"{conf_id}: no days found in the sheet; has its layout changed?")
+    check_abstracts(conf_id, days, parser.warn)
     out = DATA_DIR / f"{conf_id}.yml"
     new = {"source": f"https://docs.google.com/spreadsheets/d/{sheet_id}", "days": days}
     old = yaml.safe_load(out.read_text(encoding="utf-8")) if out.exists() else None

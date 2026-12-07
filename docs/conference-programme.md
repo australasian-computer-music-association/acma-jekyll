@@ -44,3 +44,24 @@ and lines like `11:00am  Title – Author; Author (20 min)`. Crew rostering
 (setup, packdown, AV support, walking guides) is left off the public page. If
 another year's sheet is laid out differently, adapt the parser, and keep its
 output format so `_includes/programme.html` still works.
+
+The script copes with a few slips the 2026 sheet had, and says so in its
+warnings: text after `(20 min)` is kept as a note on the item ("w guest
+performers …"); a line with no time whose title is scheduled in another
+session is a leftover from a move and is left out; a time in the wrong half of
+the day ("11:45pm" in a morning session) is read the other way when only that
+fits; and a bracketed aside after a crew line is crew too.
+
+## Abstracts
+
+Abstracts and programme notes live in `_data/abstracts/<id>.yml`, copied once
+from the organisers' programme document (its `source`), without emails.
+`_includes/programme.html` shows each as a collapsible note under its item,
+matching the item's title slugified against the entry's `key`; a session with
+no items (a keynote, an installation) is matched on its own title. Entries
+under `online_works` and `online_papers` are listed in an "Online works and
+papers" section after the last day.
+
+Unlike the programme, this file is edited by hand: when the organisers' text
+changes, update the entry. If a programme title changes in the sheet, update
+the entry's `key` to match, or its abstract stops showing.
