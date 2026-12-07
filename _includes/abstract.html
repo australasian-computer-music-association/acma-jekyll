@@ -1,0 +1,28 @@
+{%- comment -%}
+A collapsible abstract or programme note, from an entry in _data/abstracts/<id>.yml.
+  {% include abstract.html a=entry %}
+Pass label="Abstract" to name the summary (otherwise it follows `type`), and
+show_title=true to repeat the entry's own title (a keynote's talk title).
+{%- endcomment -%}
+{%- assign a = include.a -%}
+{%- if a.abstract or a.format or a.website or a.note -%}
+<details class="programme-abstract">
+<summary>{% if include.label %}{{ include.label }}{% elsif a.type == "Paper" or a.type == "Keynote" or a.type == "Workshop" %}Abstract{% else %}Programme note{% endif %}</summary>
+{%- if include.show_title %}
+<p><strong>{{ a.title | escape }}</strong></p>
+{%- endif %}
+{%- if a.type or a.institution %}
+<p class="meta">{% if a.type %}{{ a.type | escape }}{% endif %}{% if a.type and a.institution %} · {% endif %}{% if a.institution %}{{ a.institution | escape }}{% endif %}</p>
+{%- endif %}
+{%- for p in a.abstract %}
+<p>{{ p | escape }}</p>
+{%- endfor %}
+{%- if a.format or a.note or a.website %}
+<p class="meta">
+{%- for f in a.format %}{{ f | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor -%}
+{%- if a.note %}{% if a.format %}<br>{% endif %}{{ a.note | escape }}{% endif -%}
+{%- if a.website %}{% if a.format or a.note %}<br>{% endif %}<a href="{{ a.website | escape }}">{{ a.website | remove: "https://" | remove: "http://" | escape }}</a>{% endif -%}
+</p>
+{%- endif %}
+</details>
+{%- endif -%}

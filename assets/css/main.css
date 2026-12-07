@@ -137,6 +137,11 @@ body > footer a { color: inherit; }
 .programme-items { padding: 0; margin: 0.35rem 0 0; }
 .programme-items li { list-style: none; display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.5rem; margin-bottom: 0.3rem; }
 .programme-item-time { color: var(--pico-muted-color); font-variant-numeric: tabular-nums; }
+.programme-abstract { margin: 0.2rem 0 0.4rem; }
+.programme-abstract summary { font-size: 0.875rem; color: var(--pico-muted-color); }
+.programme-abstract p { font-size: 0.9rem; max-width: 42rem; }
+.programme-online { padding: 0; }
+.programme-online li { list-style: none; margin-bottom: 0.4rem; }
 @media (max-width: 576px) {
   .programme-slot { grid-template-columns: 1fr; }
   .programme-time { margin-bottom: 0.35rem; }

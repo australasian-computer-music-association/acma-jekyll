@@ -3,8 +3,12 @@ A conference programme from _data/programme/<id>.yml, which
 scripts/fetch_programme.py writes from the organisers' timetable sheet.
 Use on a conference page:  {% include programme.html id="acmc2026" %}
 Day headings are <h3>, for a page that puts this under "## Programme".
+Abstracts come from _data/abstracts/<id>.yml when there is one: an item, or a
+session without items (a keynote, an installation), gets the entry whose `key`
+is its title slugified. Its online works and papers get a section at the end.
 {%- endcomment -%}
 {%- assign prog = site.data.programme[include.id] -%}
+{%- assign abs = site.data.abstracts[include.id] -%}
 {%- if prog %}
 <p>Parallel sessions are listed under the same time slot, each with its room. <a href="{{ prog.source }}">Latest schedule</a> (the organisers' timetable).</p>
 <p class="meta">The programme may change before and during the conference. Last updated {{ prog.updated | date: "%-d %B %Y" }}.</p>
@@ -23,13 +27,24 @@ Day headings are <h3>, for a page that puts this under "## Programme".
 {%- if s.room or s.chair %}
 <p class="meta">{% if s.room %}{{ s.room | escape }}{% endif %}{% if s.room and s.chair %} · {% endif %}{% if s.chair %}Chair: {{ s.chair | escape }}{% endif %}</p>
 {%- endif %}
+{%- unless s.items %}{% if abs %}
+{%- assign key = s.title | slugify -%}
+{%- assign a = abs.programme | where: "key", key | first -%}
+{%- if a %}{% assign own = a.title | slugify %}{% if own == key %}{% include abstract.html a=a %}{% else %}{% include abstract.html a=a show_title=true %}{% endif %}{% endif -%}
+{%- endif %}{% endunless %}
 {%- for n in s.notes %}
 <p class="programme-note">{{ n | escape }}</p>
 {%- endfor %}
 {%- if s.items %}
 <ul class="programme-items">
 {%- for i in s.items %}
-<li><span class="programme-item-time">{{ i.time }}</span> <span>{% if i.authors %}{{ i.title | escape }} <span class="meta">– {{ i.authors | array_to_sentence_string: "and" | escape }}</span>{% else %}<span class="meta">{{ i.title | escape }}</span>{% endif %} <span class="meta">({{ i.minutes }} min)</span></span></li>
+<li><span class="programme-item-time">{{ i.time }}</span> <div>{% if i.authors %}{{ i.title | escape }} <span class="meta">– {{ i.authors | array_to_sentence_string: "and" | escape }}</span>{% else %}<span class="meta">{{ i.title | escape }}</span>{% endif %} <span class="meta">({{ i.minutes }} min)</span>
+{%- if i.note %} <span class="meta">{{ i.note | escape }}</span>{% endif %}
+{%- if abs and i.authors %}
+{%- assign key = i.title | slugify -%}
+{%- assign a = abs.programme | where: "key", key | first -%}
+{%- if a %}{% include abstract.html a=a %}{% endif -%}
+{%- endif %}</div></li>
 {%- endfor %}
 </ul>
 {%- endif %}
@@ -39,4 +54,26 @@ Day headings are <h3>, for a page that puts this under "## Programme".
 </section>
 {%- endfor %}
 {%- endfor %}
+{%- if abs.online_works or abs.online_papers %}
+<h3 id="programme-online">Online works and papers</h3>
+{%- if abs.online_note %}
+<p>{{ abs.online_note | escape }}</p>
+{%- endif %}
+{%- if abs.online_works %}
+<h4>Audio and video works</h4>
+<ul class="programme-online">
+{%- for a in abs.online_works %}
+<li>{{ a.title | escape }}{% if a.year %} ({{ a.year }}){% endif %} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- if abs.online_papers %}
+<h4>Papers</h4>
+<ul class="programme-online">
+{%- for a in abs.online_papers %}
+<li>{{ a.title | escape }} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a label="Abstract" %}</li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- endif %}
 {%- endif %}
