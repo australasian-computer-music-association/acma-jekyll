@@ -6,6 +6,7 @@ source: https://docs.google.com/document/d/e/2PACX-1vSEF-9Jg4XB5gw8UjyWgxneTJRO0
 online_note: These works and papers are in the Listening & Viewing Area (CREATE Lab Hub, on demand, both days from 11:00am) and on the conference Discord.
 programme:
 - key: keynote-associate-professor-donna-hewitt
+  entry: hewitt-critical-encounters-generative
   title: 'Critical Encounters with Generative AI: Agency, Authorship and Refusal in Tertiary Music Education'
   authors:
   - Donna Hewitt
@@ -16,6 +17,7 @@ programme:
   - Analysis of student reflections reveals that AI-assisted music making prompted questions about where musical creativity and authorship reside. Students located agency variously in originating ideas, directing AI, manipulating MIDI, composing additional parts, arranging, producing and making aesthetic decisions. Their reflections also foregrounded relationships between creative effort, skill development, ownership and achievement. While some found AI provided an entry point into musical practices they had previously considered beyond their capabilities, others felt distanced from the creative process or rejected AI on creative or ethical grounds.
   - The paper distinguishes AI adoption from critical engagement and proposes critical creative encounter as an approach to AI in music education. Rather than positioning AI use as an inevitable outcome, it argues for learning experiences that enable emerging musicians to examine its implications for agency, authorship, labour, ethics and creative identity, and develop informed positions about where, whether and how AI belongs within their own practice.
 - key: troy
+  entry: choi-troy
   title: Troy
   authors:
   - Yoonjae Choi
@@ -24,6 +26,7 @@ programme:
   abstract:
   - This project was created to document the time I spent with my late uncle’s family in Troy after coming to the United States for my studies. The title Troy comes from the name of the town in Michigan where they live. The piece incorporates various sound objects tied to my family memories. I used recordings of voices and events captured on my phone, then divided and restructured these moments through different synthesis techniques to recreate and reimagine scenes from my past. This work is dedicated to my late uncle and his family in Michigan.
 - key: drowning-in-the-weight-of-your-expectations
+  entry: rose-drowning-weight-your
   title: Drowning in the Weight of Your Expectations
   authors:
   - Sophie Rose
@@ -33,6 +36,7 @@ programme:
   - Drowning in the Weight of Your Expectations is a fixed audiovisual piece exploring the experience of growing up “girl,” created through destructively editing audio through glove- and ring-based gestural devices. It considers the contradictory expectations placed upon girls and women and the cumulative pressure to perform femininity in particular ways. The spoken text follows these contradictions from childhood and adolescence into adult experiences of everyday sexism and male-dominated professional and academic environments. The sound develops through a gradual transition between naturalistic and technologically manipulated environments. The piece begins with low-frequency sounds created by manipulating audio samples to mimic whales, establishing an underwater environment. Clarinet samples are altered to imitate birdsong before gradually giving way to field recordings of real birds. A distant group of female singers sings “Tōhjvo”. A spoken voice emerges within this environment and is
     progressively captured, distorted, repeated, fragmented, delayed, and granularised. Noise, static, scraping, bubbling, and low-frequency sounds accumulate around the voice before genuine bird-song gradually becomes more prominent. The video shows an unexpressive woman slowly painting her face and neck white while staring directly into the camera. The image ghosts, with black eyes mirroring the background, as a prismatic effect gradually intensifies. These transformations reference expectations of feminine presentation and the pressure to construct an acceptable exterior while plastering over underlying problems. The white face also references the idealised white marble bodies in Western art [3], while the prismatic distortion points to the role of media structures in maintaining and reproducing gendered representations [4].
 - key: promise-light-or-tomorrow
+  entry: sheng-promise-light-tomorrow
   title: Promise Light or Tomorrow
   authors:
   - Whitney Sheng
@@ -41,6 +45,7 @@ programme:
   - 'The title comes from Kelly Caldwell''s posthumous debut collection, Letters to Forget. Much of her writing is dark, but some feels unexpectedly open, even hopeful. Knowing the circumstances of her death, I cannot help reading these fragments through counterfactuals: if the same words had gathered differently, could the ending have been different? This question extends outward through the audience. Before the performance, audience members choose and record one fragment that resonates with them from a random selection drawn from Kelly''s poems and my own writing. These chosen recordings are distorted, transformed, and woven into the electronics. Their order and sonic treatment are determined in the performance, so each version forms a different emotional path. This indeterminacy echoes the private, impossible work of grieving after a suicide loss, where imagining what might have changed is inseparable from confronting the limits of control. To hear one''s own voice return inside the piece
     is to feel both the agency of choosing the words that enter the narrative and the loss of control over where they might land.'
 - key: ridiculous-dream
+  entry: liu-ridiculous-dream
   title: Ridiculous Dream
   authors:
   - Jiayi Liu
@@ -49,6 +54,7 @@ programme:
   abstract:
   - 'My Use of Host Software and Music Production Plugins: For music production, I used Logic as the host software and the Massive synthesizer. For sounds, I used Logic’s built-in sounds, sounds modulated through the Massive synthesizer, Spitfire string sounds loaded via Kontakt, and some sampled audio material. For mixing and sound design, I used effects such as EQ, reverb, phaser, compressor, delay, and analog-style guitar and bass effects. I believe music and figure skating share commonalities. A sport as inherently aesthetic and artistic as figure skating is inseparable from music—it embodies both the power and spirit of athletics while serving as a unique form of musical expression, and it places great emphasis on the fusion of modern and traditional elements.'
 - key: ruin
+  entry: liu-ruin
   title: Ruin
   authors:
   - Jiayi Liu
@@ -57,6 +63,7 @@ programme:
   abstract:
   - Caught in the whirlpool of people can only flee in a desperate attempt to escape this predicament. But anyone never thought that the more they struggle in this "quicksand", the deeper they will fall in, and eventually be swallowed, shredded into pieces and ruined ……
 - key: untitled
+  entry: liu-untitled
   title: UNTITLED!
   authors:
   - Jiayi Liu
@@ -65,6 +72,7 @@ programme:
   abstract:
   - In the pressure to live, seemingly smoothly gasping for breath, the surface is no different, by a force behind the force from nowhere forced to push forward, always trying to go out to take a breath, in the end the last straw was also overwhelmed. "If I have a gun, I can protect you or kill you," the result will only be a fearless struggle and then be a little bit involved in the vortex, and eventually will be covered mouth, erased names to UNTITLED!
 - key: event-driven-live-notation-system-for-human-machine-interactive-system
+  entry: egido-event-driven-live
   title: Event driven Live-Notation System for Human Machine Interactive System
   authors:
   - Fernando Egido
@@ -73,6 +81,7 @@ programme:
   abstract:
   - This is a documentation paper in which a Live notation system will be described. This real-time notation system was used in a series of interactive works collaboratively composed by the attendees and played by the musicians, who received the created notes in theirs mobiles phones through the live notation system. A new way of receiving the notes in real time was needed. The real-time generative system created the score for the musician; this Real-time notation permitted composing with real-time interactive materials, for example, the collaboration on stage of the musicians or attendees’ participation. This Real-time notation system has been designed to be easy to implement and use with as much software as possible under the GNU license and with inclusivity in mind. I will use the accumulated experience to provide some theory about the design of Live-Notation systems, as well as some recommendations for the design of visual displays for musicians.
 - key: where-image-meets-sound-graphic-scores-as-acts-of-sonic-resistance
+  entry: burke-where-image-meets
   title: 'WHERE IMAGE MEETS SOUND: Graphic Scores as Acts of Sonic Resistance'
   authors:
   - Brigid Burke
@@ -82,6 +91,7 @@ programme:
   - 'Graphic notation has always been an act of resistance a refusal to submit to the prescriptive authority of conventional Western staff notation, to the tyranny of the fixed score, and to the assumption that the composer''s intention must be fully transmitted, unambiguously, to the performer. This paper traces the historical lineage of graphic notation from early 20th-century visual music Ruttmann, Lye, Bute, and Murzin''s ANS Synthesizer through the experimental scores of Cage, Feldman, and Berberian, to Burke''s own contemporary polymedia practice. Four dimensions of sonic resistance are identified: against notational authority; against medium hierarchy; through the body and improvisation; and through environmental and cultural witness. Five compositions serve as case studies: Blooms and Death (2011), Gloss, Silk, Shine, and The Angst of the String. Each is examined through the lens of polymedia theory one performer-composer-visual artist creating a whole identity in which each medium
     enhances the other. The paper argues that graphic notation is not a historical curiosity but a living tradition uniquely suited to the age of audio-visual performance. The score is only the beginning; the performance is where resistance becomes sound.'
 - key: who-is-your-co-pilot
+  entry: davis-who-is-your
   title: WHO IS YOUR CO-PILOT
   authors:
   - Dylan Davis
@@ -90,6 +100,7 @@ programme:
   abstract:
   - This audiovisual work explores the evolving relationship between humanity and technology through three connected elements that together show the complex patterns of technological progress and its impact on human civilisation and the natural world.
 - key: elastic-proximity
+  entry: austinstewart-elastic-proximity
   title: Elastic Proximity
   authors:
   - Jesse Austin-Stewart
@@ -102,6 +113,7 @@ programme:
   - 'Elastic Proximity is an interactive spatial installation that reanimates archival field recordings from urban sites, resituating them within a new sensory ecology. Three standing objects, each a sentient node of sound and light, respond to the presence and movement of bodies in space. As visitors approach, dormant atmospheres awaken: traffic hums become harmonic pulses, air vents translate into tone, memory turns acoustic. Through proximity sensors, spatial sound, and colour-coded illumination, the work compresses distance, inviting audiences to slip between place and time, and turns the sculptures into agentic participants with the audience. The work investigates how sound archives function as portals, teleporting listeners into different spaces and times while interacting with audiences, anchoring them in the present moment. Elastic Proximity invites listeners to interact with disconnected moments through spatial encounter; hearing with the body, moving through the past, and shaping
     an environment that listens back.'
 - key: h-hecne-osife
+  entry: sanders-h-hecne-osife
   title: H Hecne Osife
   authors:
   - Scott Sanders
@@ -110,6 +122,7 @@ programme:
   abstract:
   - 'H Hecne Osife, 26 minutes. Fixed audio installation for two large speakers placed 6.8 metres apart and directly facing one another. As the listener moves through the space, interference effects are heard and felt as the frequencies between the speakers beat. H Hecne Osife was created for a collaborative project where artists were paired with scientists to create new collaborative works. This piece was conceived after conversation with a physicist about their areas of research: mapping of the resonant spectra of areas with fractal boundaries. By subtly manipulating the frequencies of the piece between the two speakers, interference effects are heard and felt as the listener moves through the space. The effect has been described as subtle yet profound.'
 - key: agentier
+  entry: martin-agentier
   title: Agentier
   authors:
   - Charles Martin
@@ -119,6 +132,7 @@ programme:
   - 'Agentier, a play on "agentic clavier", is a small intelligent synthesiser for exploring new kinds of music made possible by human–AI creative collaboration. Inside Agentier, a neural network trained on an hour of my own knob-turning generates a continuous stream of musical gestures: pitches, timbres, filter sweeps, the timing of each move. When I play, it listens. When I stop, even for a tenth of a second, it takes over, filling the gap with what it has learned of my playing. When I touch the instrument again, it hands the sound back. In practice, control changes hands many times a second, leading to unexpected kinds of musical output. The instrument is an assemblage of two interfaces: a Roland S-1 synthesiser, complete with tiny knobs and keyboard, and a QuNeo touch controller whose light-up sliders show me the AI state. Both send data to and are triggered by the neural network running on the IMPSY platform, which tracks eight parameter streams simultaneously: seven timbral parameters
     and one stream of notes. The AI part of this instrument can do things I can''t (like turn seven knobs at the same time). My job is to guide it with interesting musical data, letting it run when it finds interesting sounds and rescuing it when it goes the wrong way. Agentier''s AI model has been the same across more than two years of practice and multiple instrument prototypes. I carry this model with me like a trusted effects pedal. Yet the instrument keeps surprising me, and I keep changing how I play it. This performance is a single improvisation. I will try to find my way into the instrument''s feedback environment, build a texture with it, and you can judge whether, by the end, either of us can tell which of us is playing.'
 - key: liquid-tensioning
+  entry: egido-liquid-tensioning
   title: Liquid Tensioning
   authors:
   - Fernando Egido
@@ -127,6 +141,7 @@ programme:
   abstract:
   - Liquid Tensioning is a work for violin and bass clarinet, live notation, live generative system, live electronics, and attendees’ participation. Liquid Tensioning is a Collaborative and interactive work in which the work is real-time created in real time through self-evaluation of the work. Attendees will evaluate the work via a web app, and the musical generative system will change in real time according to the evaluation. The Musicians will receive notes via a live notation system on their mobile phones. The title of the work refers to the model of tensioning provided by the generative system based on a musical tensioning that is not related to the properties of the musical material.
 - key: obfuscation
+  entry: spiliopoulos-obfuscation
   title: Obfuscation
   authors:
   - Leonidas Spiliopoulos
@@ -136,6 +151,7 @@ programme:
   - 'A game-theoretic scripted composition with two types of players. Organizations (senders) transmit the true signal (a fundamental frequency) that is strategically hidden amid spectral noise to the receiver. The individual (receiver) strives to recover the true signal from the noise, to resist the senders’ strategic advantage gained through the induced uncertainty. Players face computational costs in hiding and seeking the true signal, processing time delays, and high uncertainty, rendering a stable long-run equilibrium impossible. Organizations obfuscate (Brunton and Nissenbaum, 2015) the true signal by embedding it in instances of Dynamic Stochastic Synthesis (Xenakis, 1991): different strategies can be played by manipulating the distribution parameters (type, random walk order, boundaries and step size) of pitch and amplitude modulation, and the spectral complexity by varying the number of breakpoints in each cycle. The individual is boundedly rational in their computational abilities,
     employing a two-step heuristic. The signal is passed through a Fast Fourier Transform and then the resulting partials below an amplitude threshold are completely removed to approximately recover the fundamental. The receiver’s strategies include the number and width of the FFT frequency bins, the level of the amplitude threshold, the speed of adjustment and smoothing between the samples. Initially, a single organization and individual play the game, until a technological advance lowers the computational costs of DSS, increasing the optimal degree of obfuscation and attracting three more spatially-distributed organizations. They compete for the receiver’s limited attention, ignoring the externalities of their actions. The listener can discern the organizations’ strategies as they are more spectrally complex, dynamic, and vociferous than the individual’s strategies. The sonic and spatial trajectories depict their unfolding interactions, and the inevitable descent to system failure.'
 - key: why
+  entry: cerro-why
   title: why
   authors:
   - Emiliano del Cerro
@@ -144,6 +160,7 @@ programme:
   abstract:
   - 'Why is an acousmatic piece, composed with physical modeling synthesis, and digital signal processing of audio files. The composition uses theories derived from CAC as Artificial Grammars, Diatonic theory and stochastic generation of notes and rhythms. This methodology can be derived with some opcodes of Csound and theories stated by authors as Clough, Roads, Babbitt, Wuorinen and Koenig. It uses musical motives that can be combined, transformed and presented in an immersive situation with 4 and/or 8 Loudspeakers. Keywords: Computer assisted composition, synthesis, DSP, Space, mosaic structure.'
 - key: incamera-2023
+  entry: vickery-incamera
   title: inCamera (2023)
   authors:
   - Lindsay Vickery
@@ -152,6 +169,7 @@ programme:
   abstract:
   - InCamera was created for DeeDee Noon's exhibition/installation Toying with Photography in 2023. The audio comprises 143 sampled sounds of a variety of historic "film cameras" from the famous Kodak Brownie and the Polaroid Swinger to the Disney Mickey Mouse Clubhouse camera - all immaculately recorded by Noon. The installation version of the work ran in four channels from a generative Max patch on an infinite loop including both the "raw samples" and transformed samples processed in real-time using various objects in Eric Lyon's FFtease library. The structure of the work is created by 22 indeterminately ordered states using contrasting texture, duration, polyphony, processessing and spatial diffusion strategies. The linked 7 minute "concert version" is a stereo reduction of a 7.2 spatial mix created using ICST's Ambisonic objects.
 - key: mantra-of-enfolding
+  entry: klein-mantra-enfolding
   title: Mantra of Enfolding
   authors:
   - Eve Klein
@@ -161,6 +179,7 @@ programme:
   - 'We begin as a zygote, a spec floating on an infinite uterine sea. Enfolded completely, we are nurtured entirely inside another. What develops is an intimate dance, where our growth, felt but hidden, is sustained in an uncertain space of our parent''s imagination. We are a universe of possibilities, forming our first human relationships with our parent/s through surges of hormones, expansion, motion, and later, sound. Mantra of Enfolding explores our first embrace as one of submergence. Hydrophones place us under the ocean, swimming with blue whales and schools of fish. Our parent/s seek us with sonography, soundwaves tracing our forming body, revealing our fluttering heartbeat inside grainy noise. Electronic beeps and metallic pulses of the medical environments monitoring pregnancy penetrate these moments. Meanwhile, the heartbeat of parent and child overlap, beating at different tempos, yet synchronised, body to body. From as early as sixteen weeks we begin to hear sound, firstly the
     beat, breath and gurgling of the body surrounding us. Later, our hearing sharpens to the external world: the voices of our parent/s reach us inside our ocean. When we are birthed into the world, we know them as belonging to us.'
 - key: crosstalk
+  entry: weaver-crosstalk
   title: CROSSTALK
   authors:
   - Alexis Weaver
@@ -171,6 +190,7 @@ programme:
   - Crosstalk is inspired by the patterns of interference, interruption and redirection that occur between two conscious entities engaged in dialogue. Sounds shift between processed and heavily unprocessed material, allowing listeners to peer through studio manipulations in order to experience interactions captured in recording. The sound material in Crosstalk was sourced from a single recording session in an underground carpark in Sydney, Australia. A range of musical and extramusical items were used to capture an improvised ‘field recording duet.’ Much of the work’s musical structure was developed in real space and time, through the composers’ spontaneous sonic conversations. These improvised interchanges were captured across different levels of the carpark, forcing sound to travel through and around concrete slabs, pillars and walls to meet their conversation partner. The sound of the cavernous space appears as a distinct character, not only creating a dense ecosystem for other animalistic
     actors but also by injecting itself into the conversation, colouring recordings. This work is presented as an exploration of co-composition, where two electroacoustic composers with defined, developed practices work together for one outcome. Everything from the field recording, the structural planning, and even the DAW used to compose was shared. The result is a creative product that retains remnants of both composers’ voices as well as a new, shared compositional language.
 - key: the-sunken-castle-of-lough-gur
+  entry: yarham-sunken-castle-lough
   title: The Sunken Castle of Lough Gur
   authors:
   - Tim Yarham
@@ -180,6 +200,7 @@ programme:
   - Before writing was conceived, stories and histories were carried in song as humanity's earliest technology for preserving cultural memory. The Sunken Castle of Lough Gur (for solo violoncello and orchestra) reimagines Irish mythology through a spatialised orchestral sound world. Centred on Áine, the goddess of sovereignty, fertility, and the moon associated with Cnoc Áine and County Limerick's Lough Gur, the work explores ancient folklore and the misuse of power, the defence of dignity, the search for healing, and the possibility of renewal after loss. The composition places the listener directly within the mythic landscape. The solo violoncello represents Áine as a continuous presence, while shifting orchestral textures and multi-channel spatial diffusion evoke memory, water, sovereignty, and the supernatural realm of the Sídhe. Across three movements the piece charts themes of sovereignty, healing, and supernatural emergence. By integrating spatial audio techniques with programmatic
     orchestral writing, the work investigates how ancient narratives concerning power, dignity, and renewal continue to resonate within contemporary artistic and technological practices.
 - key: self-referential-generative-systems-based-on-self-evaluation
+  entry: egido-self-referential-generative
   title: Self-referential generative Systems based on self-evaluation
   authors:
   - Fernando Egido
@@ -188,6 +209,7 @@ programme:
   abstract:
   - Self-referential musical generative systems offer an expansion of computer creativity by using nonconventional musical materials as the seed of the algorithmic generative process. The problem of evaluating the outcome of musical generative systems is a topic of growing importance. We can use the self-evaluation of a system as the main non-conventional musical material by integrating the evaluation of the work into a self-referential generative system. To show the creative possibilities of Self-referential musical generative systems based on their evaluation, several works that implement this concept will be described, documented, and discussed.
 - key: issues-of-accessibility-within-music-production-and-composition-in-aotearoa
+  entry: austinstewart-issues-accessibility-within
   title: Issues of Accessibility within Music Production and Composition in Aotearoa
   authors:
   - Jesse Austin-Stewart
@@ -198,6 +220,7 @@ programme:
   - In this paper, we discuss the emergent findings from our recent research on disability accessibility in recording and music production in Aotearoa. Through this mahi we have undertaken an extensive series of hui with tāngata whaikaha Māori, whānau hauā, d/Deaf, and disabled music makers in Aotearoa to better understand their experiences recording, producing, and releasing music, as well as applying for funding. Our participants reported a wide range of issues, experiences, and negative and positive encounters within New Zealand’s music industry ranging from a lack of information and understanding about disability, to spaces being physically inaccessible, through to lack of resource for tāngata whaikaha Māori, whānau hauā, d/Deaf, and disabled peoples. This work addresses a critical lack of qualitative research based in meaningful community engagement with disabled music artists in Aotearoa; moreover, in wider academic research, disabled participants are rarely appropriately compensated
     for their time and expertise. This project has been based in a participatory method that upholds the mana of disabled artists and audiences as knowledge-holders and uses a best-practice approach that recognises the value of this knowledge. In this presentation, we will discuss a summary of the findings of this research with the aim of encouraging critical reflections on our own positionality within this work, as disabled and non-disabled music makers accordingly, as well as how we can continue to promote accessibility within our own production and compositional practice. This research was funded by NZ On Air.
 - key: cavernous
+  entry: shin-cavernous
   title: Cavernous
   authors:
   - Seongah Shin
@@ -207,6 +230,7 @@ programme:
   - Caves are compelling spaces not only in their physical and spatial dimensions, but also as environments that offer profoundly new sonic experiences. Jeju Island, a volcanic island located in the southern part of Korea and one of the places I am particularly drawn to, is home to numerous lava caves along its coastline. While its large and extensive lava cave systems are well known, the mysterious qualities of the smaller caves scattered throughout local communities are equally fascinating. These spaces offer unfamiliar visual experiences while simultaneously inviting the discovery of new sonic phenomena. The experience of listening within such environments—where sound is shaped by the physical characteristics of the space itself—can be highly distinctive and transformative. This work explores the intersection of harmony and dissonance that emerges from encountering new visual and auditory perspectives within familiar natural and constructed environments. It examines the ways in which
     visual perception and sound may become synchronized, while at other moments remaining independent and existing as separate layers. Through this interaction, the work seeks to explore the subtle points of convergence and divergence between what is seen and what is heard. Natural sound samples and artificially generated sounds are brought together throughout the work. At times, they retain distinctly different sonic characteristics; at other moments, subtle similarities [abstract ends here in CMT]
 - key: a-new-form-of-life
+  entry: tsang-new-form-life
   title: A New Form Of Life
   authors:
   - W. Sze Tsang
@@ -215,6 +239,7 @@ programme:
   abstract:
   - 'A New Form Of Life is an audio-visual work combining virtual synthesisers, field recordings, and a digital autonomous instrument in response to Boorloo-based bioartist Donna Franklin''s explorations into other-than-human entities, as part of the Carbon Synthesis: Spatial Dissonance exhibition held at The Birley, Preston UK, in March 2026. The creation of the work reflects the creation of xenobots (aka synthetic constructs) - through taking an element of the clawed frog (Xenopus laevi) and programming it for a certain function. Here, the image of Xenopus laevi rRNA drives a digital autonomous musical instrument, with the movement of the cursors shaping the audio composition. Accompanying the instrument are various field recordings of ice as it melts and grinds, as a way of invoking the hostile environments some other-than-human entities not only resist, but thrive within.'
 - key: co-composing-electroacoustic-music-developing-a-framework-for-effective-collaboration
+  entry: weaver-co-composing-electroacoustic
   title: 'Co-Composing Electroacoustic Music: Developing a Framework for Effective Collaboration'
   authors:
   - Alexis Weaver
@@ -225,6 +250,7 @@ programme:
   - 'Indirect collaboration has become an accepted norm of electroacoustic music making. In part a result of geographical separation and the democratisation of music, many composers have utilised indirect collaboration to establish connection in an increasingly isolated practice. Indirect collaborations tend to rely on asynchronous and almost hierarchical approaches to composition. Moreover, this style of collaboration does not sufficiently address underlying issues such as separation and isolated working environments. Academic theory also faces challenges: most of the core literature that discusses the act of fixed media composition has been written by sole authors; and the possibilities of close collaboration remain relatively unexplored. The current project serves as a preliminary investigation into how real-time in-person collaboration (termed ‘co-composition’) impacts the aesthetics, style, and approach of electroacoustic composers, in resistance to established norms of hyper-individualism
     within the field and in the encouragement of ‘community’ as an ideal. Through an analysis of the resultant work Cross-talk, this paper outlines some of the interesting musical results of co-composition, spanning from sound sourcing to production of the electroacoustic work. Through these insights, the authors propose a framework for others hoping to incorporate co-composition into their creative practice.'
 - key: illumination-is-fractioned
+  entry: burke-illumination-is-fractioned
   title: Illumination is Fractioned
   authors:
   - Brigid Burke
@@ -234,6 +260,7 @@ programme:
   - Illumination is Fractioned is an experimental audiovisual performance for Bb clarinet, handmade experimental string instruments, live electronics, and real-time video, written and performed by Dr. Brigid Burke. The work explores resonance, shadow, and the spatial acoustics of the performance environment asking what happens when breath, noise, and architecture speak to one another. The work draws its breath from the natural world. Breath connects to wind; wind connects to water; water connects to light. These elemental forces shape the extended instrumental techniques at the heart of the performance breath sounds, multiphonics, microtones, and noise textures that push the clarinet and handmade string instruments beyond their conventional voices and into the territory of the environment itself. Live electronics translate these acoustic gestures into colours, lines, and moving images that flow, fragment, and dissolve in real time, mirroring the shifting, unpredictable movement of wind across
     water and light across a surface. Sound and image are treated as equal, inseparable identities. No single medium dominates the electronics respond to the acoustic instrument, the video responds to the sound, and the architecture of the space shapes both. Each performance is unique, formed by the acoustic and environmental properties of the space and the improvisatory decisions made in the moment. No fixed, repeatable version exists. Illumination is Fractioned engages with the ACMC 2026 theme of Resistance Music through its refusal of medium hierarchy, fixed scores, and the authority of the single, reproducible work. The score is only the beginning the performance is where resistance becomes sound, and sound becomes light, wind, and water. Video documentation · Performance links vimeo.com/1222579092 brigidburke.net
 - key: concrète-collision-an-internet-of-sound-remixing-system-and-live-instrument
+  entry: marynowsky-concrete-collision-internet
   title: 'Concrète Collision: An Internet of Sound Remixing System and Live Instrument'
   authors:
   - Wade Marynowsky
@@ -242,6 +269,7 @@ programme:
   abstract:
   - Concrète Collision is an open-source, browser-native system and instrument for real-time generative composition using found sound retrieved dynamically from public audio repositories. The system embodies Pierre Schaeffer's Musique Concrète principle of using recorded, real-world or fabricated sounds as raw material rather than starting with musical notation or traditional instruments. Via a four-track audio mixer and effect chain system, Concrète Collision deliberately creates random sonic collisions through a non-repeating, vibe-driven retrieval, cutting and mixing engine. The instrument operates without installation, synthesis, or pre-authored content, using the internet of sound as the source. The internet is treated not as a distribution medium but as a living sound library, drawing on the full spectrum of recorded sound to situate the work within the sound art tradition.
 - key: viaji-di-som-telematic-version-2
+  entry: oliveiro-viaji-di-som
   title: Viaji di Som (Telematic, version 2)
   authors:
   - Mark Oliveiro
@@ -251,6 +279,7 @@ programme:
   - 'Viaji di Som (Journey of Sound) is a 20-minute telematic performance developed from my contribution to Ports: from Kowloon to Kamay, a site-responsive production presented in Botany in May 2026. Ports combined live music, electronics, projection, poetry and movement to explore migration, memory, waterways and place-making. In the original performance I worked as composer, technical director, electronics performer and vocalist. Viaji di Som placed Branyo-derived rhythmic material, live processing and voice within an ensemble involving piano, Chinese instruments, projection and poetry. For ACMC2026, I propose a concentrated telematic realisation in which sound and data travel between connected locations, making passage, distance and belonging operational within the performance system. The work uses a Max/MSP/Jitter environment built around networked audio capture, rewriteable stereo buffers and distributed signal routing. Live sounds are recorded, transformed, transmitted, received and
     reintroduced into performance. The system distinguishes between what is requested, sent, received and perceived. Latency, interruption, packet loss, feedback and silence become compositional materials. The journey of sound is shaped by the conditions through which it passes. The performance unfolds through departures, crossings, arrivals and returns. Rhythmic and vocal fragments circulate, stretch and become displaced across the network, while performers respond to the relationship between local action and remote consequence. Projection and interface states register transmission, delay and transformation, extending the work’s audiovisual and intercultural concerns without reproducing the original production. Viaji di Som asks how musical identity changes as it moves between bodies, places and representational systems. It proposes telematic performance as situated composition: a practice in which network architecture, cultural memory and human interpretation jointly determine form.'
 - key: ricochet-composing-correlated-motion-in-spatial-music-performance
+  entry: callaly-ricochet-composing-correlated
   title: 'Ricochet: Composing Correlated Motion in Spatial Music Performance'
   authors:
   - Joseph Callaly
@@ -260,6 +289,7 @@ programme:
   - 'This paper introduces Ricochet, a real-time system for composing and performing spatial music that generates the motion of many sources and transmits it as OSC to external renderers, producing structured motion rather than audio. It suggests that this arrangement makes the composer’s material the behaviour of a population, and identifies three operations it opens: 1) correlation as a controlled variable, where the degree, topology, and timescale of shared motion determine whether many sources are heard as one object; 2) cross-domain articulation, where a single motion structure drives position, pitch, and timbre together, so that spatialisation becomes generative material prior to synthesis; and 3) replayable generativity, where stored seeds fix generated particulars while control remains live. These are examined through the Erosions I–III suite, works for 256 voices in which Ricochet drives synthesis and spatialisation in Max/MSP, for performance on a multichannel speaker array. Ricochet
     is released with tutorial patches on a publicly available repository. The paper contributes an account of correlated motion as compositional material, a citable system, and a discussion of what reproducibility means when motion and sound are separately authored.'
 - key: createlab-phases
+  entry: perren-createlab-phases
   title: CREATELab Phases
   authors:
   - Chris Perren
@@ -268,6 +298,7 @@ programme:
   abstract:
   - In a paper submitted separately, I introduce AV Phase Machine, a Max for Live-based tool for generating Audiovisual artworks with phasing and polyrhythmic time structures. CREATELab Phases are a series of 3 site-specific works created using this tool, and designed to take advantage of the unique Audiovisual capabilities of CREATELab. They use the full and exact resolution of the 360° display and 7.2 multichannel audio (the versions linked below are stereo for ease of demonstration). They may be presented directly to audiences as concert works, or looped as installations. It addresses the conference theme of resistance through its nature as an ephemeral, durational experience, inviting audiences to occupy a slower space of deep, abstract time.
 - key: where-is-the-cut-material-agency-in-intelligent-musical-instruments
+  entry: martin-where-is-cut
   title: Where Is the Cut? Material Agency in Intelligent Musical Instruments
   authors:
   - Charles Martin
@@ -277,6 +308,7 @@ programme:
   - 'Two musicians perform a duet with two intelligent instruments. A gap opens in the texture. Afterwards, one describes it as a moment of tight control while the other says they had relinquished control. Same sound, different perspectives. This talk starts from that moment and asks: when an AI acts autonomously inside a musical instrument, how does agency move? Intelligent musical instruments are digital instruments in which an AI model generates musical actions independently of the performer. Drawing on practice since 2019 involving solo and ensemble performances with the open source IMPSY system and other intelligent musical instruments, I trace how the boundary between "what the human did" and "what the AI did" behaves in performance. To spoil the ending, this boundary is not fixed, it moves! The agential cut slides continuously and audibly within a single sonic phenomenon, and performers learn to sense and steer it: a skill that Yichen Wang and I have called navigating agency. I discuss
     how, in this work, the growing sense of agency lives in the configuration (the mapping and the relationships involved), not in the model''s weights. Reading this practice through Karen Barad''s agential realism, I argue that intelligent instruments suggest a revision of what an apparatus is: one whose material practice continuously re-performs the agential cut. In present frames for human-AI interaction where AI is a tool or a teammate, the decision on who should do what is made within the system design. These performances show that this decision is not stable: the agential cut is mobile, contestable, and worked for, and this is a generative part of musical collaboration and practice. I close with a design stance for creative AI systems, where we design for navigability rather than transparency, and a claim that first-person musical practice is a way of knowing about human-AI collaboration that controlled studies cannot reach.'
 - key: meap-automated-latency-compensation-and-daw-integrated-control-for-heterogeneous-mechatronic-musical-ensembles
+  entry: manning-meap-automated-latency
   title: 'MEAP: Automated Latency Compensation and DAW-Integrated Control for Heterogeneous Mechatronic Musical Ensembles'
   authors:
   - Alex Manning
@@ -286,6 +318,7 @@ programme:
   - Heterogeneous ensembles of mechatronic musical instruments (MMIs) are simultaneously hard to synchronise and hard to use. Each instrument has its own mechanical latency, and in the case of ranged instruments such as robotic bass guitars, this latency varies per note due to the distance an actuator must travel. Existing MMI control systems resolve parts of these problems but expect composers to write code or hand-tune latency constants, which effectively excludes non-technical musicians. This paper presents MEAP, a system that addresses both problems together. MEAP defines two instrument abstractions, Fixed-Set and Ranged, that let new MMIs be onboarded through an interface rather than by editing source code. An automated routine profiles every instrument's per-note latency, and the results drive ensemble-wide synchronisation. Control is delivered through three VST plugins that run inside the user's digital audio workstation (DAW) and communicate over the Open Sound Control (OSC) protocol
     to a server on a Raspberry Pi 4. The server manages the ensemble and applies per-note delays before forwarding MIDI to the instruments. Over a wired LAN, the maximum deviation between instrument medians falls to 4 ms, within the 12.5 ms perceptual threshold. An eleven-participant user study saw unaided task success rise from 26.5% to 91%.
 - key: collaborative-musical-agency-and-tactility-in-interactive-electroacoustic-improvisation-guided-by-deep-listening
+  entry: christensen-collaborative-musical-agency
   title: Collaborative Musical Agency and Tactility in Interactive Electroacoustic Improvisation Guided by Deep Listening
   authors:
   - Matthew Christensen
@@ -295,6 +328,7 @@ programme:
   - This presentation describes my ongoing research investigating how adapting concepts from game audio into a tactile performance system can serve as a catalyst for creative growth. Grounded in Pauline Oliveros’s practice of Deep Listening, and adapting her Expanded Instrument System (EIS), I will focus on describing the iterative design and performative testing of bespoke hardware/software systems that merge live acoustic improvisation, pre-composed elements, and transformative processors with varying degrees of tactility and agency. In performance, Deep Listening practices - navigating between focal and global attention, and Oliveros’s cycle of actions from Sonic Meditations (1971) - served as the primary improvisational methodology for listening and responding to the evolving electroacoustic environment as a collaborative partner in the performance. Whole body listening and responding through intentional tactile interactions also challenges notions of reactive, deterministic behaviours
     vs interactive behaviours in interactive music systems.
 - key: shugorei-presents-bayang-irama-a-musical-fantasy
+  entry: green-shugorei-presents-bayang
   title: 'Shugorei Presents Bayang Irama: a Musical Fantasy'
   authors:
   - Thomas Green
@@ -305,6 +339,7 @@ programme:
   - 'Bayang Irama: the live performance of a musical fantasy, for acoustic percussion, electronic percussion and live electronics by Shugorei, the duo of percussionist Nozomi Omote and composer and electronic artist Thomas Green. Created in parallel with an intensive period of collaboration with Javanese, Japanese and First Nations composers and musicians in 2026, the work considers identity as something made through musical encounter. For Shugorei, fantasy arrives through sound. Acoustic and electronic sounds are transformed through improvisation. Each performer responds to a changing sonic environment, allowing identities to emerge through interaction: neither wholly accidental nor fully predetermined. This approach draws on Martin Stokes’ understanding of music as active in the formation of social identities, as well as Ulrik Volgsten’s account of sonic imagination as affective and socially distributed. Alistair MacDonald’s idea of “co-estrangement” further suggests how live electronics
     can disrupt performers’ relationships with their own sounds, making musical identity something emergent in music making. Bayang Irama treats fantasy not as an escape from reality, but as a way of resisting a received view of musical identity: fantasy supplants "imag"-ination in describing how sound shapes the world.'
 - key: av-phase-machine-a-tool-for-generating-audiovisual-phasing-compositions
+  entry: perren-av-phase-machine
   title: 'AV Phase Machine: A Tool for Generating Audiovisual Phasing Compositions'
   authors:
   - Chris Perren
@@ -314,6 +349,7 @@ programme:
   - This paper introduces AV Phase Machine, a Max for Live device which generates audiovisual artworks. It is based on phasing or polyrhythmic time structures which control audiovisual materials, causing them to drift in and out of alignment in interesting and satisfying ways, much like a wave pendulum. It addresses the conference theme of resistance through its nature as a ephemeral, durational experience. Existing multi-media work which uses harmonic ratios, phasing, and polyrhythm as an organisational method for both sound and vision is discussed, including the animated films of John Whitney and Bill Alves, the wide-ranging installation and media work of Memo Akten, the web-based creations of Jim Bumgardner, YouTube Channel “Lucid Rhythms”, and some of my own compositions. AV Phase Machine is discussed within this context as a novel generator of hypnotic durational audiovisual artworks. Its basic programming is discussed, along with potential uses. Insights gained through the process
     of its creation are shared.
 - key: planetary-dispersion-modelling-atmospheres-as-playable-sound-conditions
+  entry: portelli-planetary-dispersion-modelling
   title: 'Planetary Dispersion: Modelling Atmospheres as Playable Sound Conditions'
   authors:
   - Daniel Portelli
@@ -323,6 +359,7 @@ programme:
   - Planetary Dispersion is an interactive and programmable acoustic world I built in Unreal Engine using Blueprints and MetaSounds. It combines an explorable 3D environment with a control widget that lets users examine how sound might be altered by the atmospheric and environmental conditions modelled for planets, moons, and speculative worlds. By making planetary conditions audible and configurable, the project treats them as material for comparative listening, experimental sound design and composition. Audio signals are divided into nine approximately octave-spaced bands that can be filtered and delayed independently. The filters model the atmosphere’s spectral character, ranging from muffled to relatively bright, while the delays cause some frequencies to arrive later than others. Rather than offering only audio-specific adjustments, the system allows users to control a modelled atmosphere’s chemical composition, temperature, and pressure, which in turn shape the resulting sound. Using
     ten gas-composition sliders, users can modify a preset atmosphere or construct a custom mixture by changing the relative proportions of its gases. The system contains 46 customisable presets and allows parameters to fluctuate over time. By translating planetary acoustic modelling into a publicly available creative system, the project supports music-making, sound design and engagement with planetary science.
 - key: musical-congruency-and-visual-aesthetics-a-digital-autoethnography-in-vj-performance
+  entry: oliveiro-musical-congruency-visual
   title: 'Musical Congruency and Visual Aesthetics: A Digital Autoethnography in VJ Performance'
   authors:
   - Mark Oliveiro
@@ -332,6 +369,7 @@ programme:
   - 'The VJ represents and reinterprets musical structure in electronic music performance. Electronic music genres are often associated with visual aesthetics drawn from animation, cinema, digital art and club culture. This study examines how consistently musical and visual identities correspond, and whether VJ performance maintains these associations or recombines visual material across genre boundaries. Using digital autoethnography, the research examines the author’s VJ practice within Sydney’s electronic music club scene during 2022–2023. The dataset includes performance recordings, photographs, client briefs, schedules, digital communications, VJ media and software projects. These materials position the practitioner as both researcher and participant, enabling analysis of the aesthetic, technical and embodied decisions involved in live visual performance. Initial analysis reveals recurring patterns within the separate visual and musical classifications, with limited direct correspondence
     between them. Across shared dates and venues, distinct musical and visual categories coexist within the same performance context. Interpretation remains reflexively situated because the classifications arise from the author’s engagement with their own practice materials. Early findings suggest that musical–visual congruency rarely relies upon direct genre equivalence. Reflexive analysis supports a position identified in the literature: aesthetic congruency between visual and sonic media is contingent rather than compulsory. VJ practice produces connections through timing, energy, movement, colour, image semantics, event identity, spatial conditions and technical mediation. Congruency emerges as a situated process of cross-modal translation in which visual media may support, reinterpret or deliberately contrast with music while remaining coherent within the wider performance context.'
 - key: hyphae
+  entry: martin-hyphae
   title: Hyphae
   authors:
   - Charles Martin
@@ -342,6 +380,7 @@ programme:
   - 'Letting things grow. Hyphae is the co-creative project of Charles Martin and Alexander Hunter: two musicians performing electronic instruments in collaboration with two interconnected machine-learning agents. Martin plays synthesisers and samples on an iPad; Hunter plays synthesisers and samples on a laptop. Each musician''s setup carries an instance of IMPSYpi, an intelligent musical instrument platform running on a Raspberry Pi. IMPSYpi listens to the MIDI control data a musician produces and, when they stop, continues performing in their place, turning knobs and triggering sounds on its own. The performers can take control back at any moment, or leave the instrument running and respond to what it does. In practice, control moves back and forth many times a second, and neither party is entirely responsible for the sound that results. The machine-learning model at the heart of each instrument is deliberately small. It was trained on a few hours of our own improvisations rather than
     on a large corpus of other people''s music, so what the instruments have learned is us: our gestures, our pacing, our habits. They are beautifully imperfect. Sometimes they play like us, and often they defy expectation, leaving the synthesisers in inhuman but fascinating states that we would not have found alone. The title comes from the branching filaments through which fungi grow and connect. In performance we try to work in the same way: setting conditions, feeding the network, and letting the music find its own path through the material. Hyphae grew out of Andromeda is Coming, our long-running duo dedicated to long-form improvisation with new music technologies. The Hyphae album, released on Collected Resonances in June 2026, documents the first stage of this project. This performance continues it live: a single continuous improvisation in which the two of us and the two instruments build a texture together, from sparse beginnings to dense growth and back again.'
 - key: no-resistance-no-reward
+  entry: christensen-no-resistance-no
   title: No Resistance, No Reward!
   authors:
   - Matthew Christensen
@@ -350,6 +389,7 @@ programme:
   abstract:
   - A live, interactive electroacoustic improvisation on saxophone and mediating technology guided by Pauline Oliveros’s Deep Listening practice and adapting her Expanded Instrument System (EIS) paradigm. In this performance I navigate between focal and global attention to collaboratively co-create with a version of my evolving hybrid hardware/software Experimental Music System. This performance engages with the theme of Resistance Music by prioritising tactile interactions with the mediating technology, challenging me as the performer to expand my cognitive load and physical coordination to improvise on both saxophone and through tactile interactions with the collaborating technology.
 - key: from-noise-to-chaos-interactive-web-audio-exploration-of-hordijk-s-rungler
+  entry: amengualgomila-noise-chaos-interactive
   title: 'From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk''s Rungler'
   authors:
   - Pere Amengual-Gomila
@@ -365,6 +405,7 @@ programme:
   - 'Stage 4: The complete Blippoo Box architecture (dual cross-coupled Runglers and recursive feedback).'
 online_works:
 - title: Listening Time
+  entry: aldridge-listening-time
   year: 2026
   authors:
   - Neil Crispin Aldridge
@@ -377,6 +418,7 @@ online_works:
   - There is nothing to like, follow, or subscribe to. Instead, you are free to inhabit the music as you might have done in the past, allowing it to shape an experience that is both personal and unhurried.
   - 'Listening Time asks a simple question: what happens when we give music our time, rather than asking music to fill it?'
 - title: Uggiosa Prigionia
+  entry: argento-uggiosa-prigionia
   year: 2026
   authors:
   - Cristian Argento
@@ -386,6 +428,7 @@ online_works:
   - 'The emerging soundscape is deliberately indistinct. Concrete sounds seem to lose their substance, as if caught only in passing, filtered through a state of constant alertness. Nothing asserts itself with clarity: acoustic reality remains suspended and unstable, permeated by a subtle sense of unease. This blurring is not merely a timbral effect, but a sonic translation of dissociation, of a body struggling to recognize and organize what it perceives.The balcony thus becomes a symbolic place, a threshold that does not simply separate inside from outside, but safety from vulnerability. Listening unfolds in a precarious balance, oscillating between the desire for openness and the need for control.'
   - 'At a certain point, this tension intensifies to the point of producing a perceptual rupture: the sonic material fragments, losing continuity, as if the senses were suddenly overwhelmed.What remains, after this passage, is a sense of silent retreat—not liberating, but inevitable. A return to the interior that preserves the trace of the exterior, like a lingering echo.'
 - title: Marcello
+  entry: argento-marcello
   authors:
   - Cristian Argento
   institution: Conservatory of Palermo
@@ -397,6 +440,7 @@ online_works:
   - 'The protagonist founds NO SERRADIFALKO, an association based in Serradifalco, a town in the province of Caltanissetta (where the "K" is the medical symbol for cancer), to respond to a silent emergency: the anomalous incidence of tumours in an area historically rich in resources, abandoned after the closure of the mines in the 1980s, whose environmental and human costs have never been fully addressed.'
   - Through his testimony, Marcello recounts personal grief, civic commitment and the daily struggle of a community that has chosen awareness over silence.
 - title: Corrosion Chamber
+  entry: benard-corrosion-chamber
   year: 2025
   authors:
   - Hector Bravo Benard
@@ -408,6 +452,7 @@ online_works:
   - 'The title Corrosion Chamber evokes devices used to test the resilience of metals exposed to harsh conditions over time. It also plays on the idea of "chambers" in a metaphorical sense: the chambers of government institutions, where the original intent of laws and policies can be twisted to serve power at the expense of the public good, and the echo chambers of social media and careless AI use, where rational thought is left to corrode. The recursive processing reflects this echoing and degradation: sounds are repeatedly transformed, accumulating layers of processing that progressively obscure their origins. At the same time, the immersive spatial environment invites a form of sustained, attentive listening that counters the fragmented and distracted consumption encouraged by digital platforms.'
   - 'The piece reflects the political tensions of our present moment: the foundations of democracy and international law under sustained assault from authoritarian governments, and our capacity to perceive reality clearly, think independently, and connect genuinely with one another worn down by concentrated power and the corrosive effects of AI-generated content and social media. Algorithmic processes were used in developing the materials of the piece, but no generative AI was used.'
 - title: Interlude
+  entry: benard-interlude
   year: 2022
   authors:
   - Hector Bravo Benard
@@ -420,6 +465,7 @@ online_works:
   - 'Rather than treating quietness as an absence of sound, Interlude explores it as a state of heightened perception. Its gradual accumulation and release of sonic energy invite immersion, reflection and inward listening. In the context of the theme Resistance Music, the work proposes a form of resistance through attentive listening: a refusal to treat music merely as background accompaniment, mood-setting content or an endlessly consumable stream. Instead, it invites the listener to pause, suspend habitual patterns of listening and engage with the subtleties of sound on their own terms.'
   - While originally conceived as an interlude between Nowhere and In the Fog, presented at ACMA in 2024, the work also has it own independent identity. It can be experienced as a standalone composition or as a perceptual interlude within a broader acousmatic concert programme—a moment to pause, listen closely and attend to the subtleties of sound.
 - title: Warped Dreams
+  entry: benard-warped-dreams
   year: 2023
   authors:
   - Hector Bravo Benard
@@ -432,6 +478,7 @@ online_works:
   - The work uses synthetic sounds alongside fragments of found recordings from different instrumental performances that appear heavily processed. Through granulation and filtering, these materials are fragmented, transformed and combined into dense, shifting masses of sound. Originally produced in higher-order Ambisonics, the piece uses spatialization to distribute its materials across a multidirectional sonic field, creating a sense of disorientation as sounds stretch, blur, overlap and reorganize themselves across the room.
   - Rather than attempting to resolve or alleviate the experience of sensory overload, the composition takes it as a point of departure for a focused and immersive listening experience. The density, fragmentation and unexpected juxtapositions of the sounds evoke the way auditory impressions can persist, intermingle and transform in our memories and dreams. The work invites the listener to engage with this complexity through attentive listening, experiencing the sonic overload not as competing streams of information, but as a deliberately shaped musical labyrinth to be explored and navigated through attentive listening.
 - title: Doorframes covered in masking tape
+  entry: benedetti-doorframes-covered-masking
   authors:
   - Mattia Benedetti
   institution: Conservatorio di Padova
@@ -442,6 +489,7 @@ online_works:
   - Warehousing - corporations buying entire floors (entire buildings) just lo leave them empty and raise the prices. At the center of our cities, this creates a vacuum - a space barely seen, barely existing.
   - The piece is not a naturalistic description - it’s a vaguely distorted mirror of the subjective feelings this kind of liminal space evokes.
 - title: CHAOTIC ITINERANCY
+  entry: choi-chaotic-itinerancy
   authors:
   - Wonseok Choi
   institution: Hanyang University
@@ -452,6 +500,7 @@ online_works:
   - ‘CHAOTIC ITINERANCY’ is a power electronics piece realizing harsh noise and glitch textures. Simple signals pass through an effects chain aimed at heavy distortion to gain saturated textures. Here, they lose their original forms and are rebuilt into new ones. The listener perceives the deconstructed sound and its remaining essence simultaneously. As the processing shifts, the listener is placed right in the middle of the distorted sounds' itinerancy.
   - Three sections themed ‘Accumulation’, ‘Mutation’, and ‘Derivation’ form chaotic textures using different methods. They share a goal of presenting fragmented sensations. Yet, because the methods differ, the area where itinerancy is felt and the character of the textures become distinct. Through this process, I sought to find possibilities in excessively damaged materials. I also intended to sonically map this itinerancy by controlling methodologies and detailed elements.
 - title: Sonic Dialogues Between Past and Future
+  entry: dokic-sonic-dialogues-between
   authors:
   - Mirjana Dokic
   institution: School of Creative Media, City Univesity of Hong Kong
@@ -464,6 +513,7 @@ online_works:
   - 'Electroacoustic techniques function not merely as tools, but as bridges between cultures, allowing for hybrid forms that cannot be linked to a singular source. As cultural memory and innovation coexist within the resulting sonic realm, listening becomes a means of transcultural engagement. This is what Gadamer (1960/2004) identifies as hermeneutic understanding: cultural meaning carried forward through encounter rather than preserved in fixed form. More precisely, it is what Gadamer names fusion of horizons, Horizontverschmelzung: material that resists immediate assimilation, meeting a listener''s formed horizon of expectation with the invitation to expand, rather than the confirmation of what was already known.'
   - 'The title names this condition directly: past and future, present at once, granulated until neither can be told apart from the other. Ultimately, the work invites the audience to experience music beyond a representation of cultural diversity, as a site of continuous exchange where these sonic correspondences surface not as abstract ideas but as lived, perceptual experience.'
 - title: Sonic Fragmentation
+  entry: gomes-sonic-fragmentation
   year: 2026
   authors:
   - Daniel Gomes
@@ -478,6 +528,7 @@ online_works:
   - 'Glass and tile shards were chosen as sound objects. Though not naturally resonant, these materials enabled exploration through vibration and human manipulation, bridging physical objects with digital sound. Performance and improvisation were crucial in shaping the piece''s structure, with tonality and gesture determined by performer’s choices and technique. Controlled sound events combine live performance with partial automation. Two key algorithms shaped the digital soundscape: Chebyshev''s Polynomials for filter design, optimizing frequency selectivity and ripple control, and the Sieve of Eratosthenes for prime sample intervals, enhancing sound fidelity. Spatial reference was essential for distinguishing individual synthesis streams. The glass shard motif served as the primary interaction model, with tile fragments helping define sound event morphology. The concept of linearity guided the overall form, using sampling as an isomorphic representation. This framework allows various media
     to be projected through vector matrices across different spectra while preserving their essential characteristics and artistic integrity.'
 - title: In Case of Emergency
+  entry: hunt-case-emergency
   year: 2026
   authors:
   - Joel Hunt
@@ -491,6 +542,7 @@ online_works:
   - The work’s ecological dimension emerges through metaphor rather than direct representation. Glass stands in for fragile environmental, social, and technological systems, evoking the precarious balance between human activity and the world we inhabit. Rather than depicting an environmental soundscape, the composition invites listeners to experience fragility through sound and consider whether destructive processes must determine the future.
   - Engaging the theme of “Resistance Music,” In Case of Emergency challenges linear narratives of destruction. Through its palindrome and the transformation of reversed sounds into forward motion, the work questions the inevitability of irreversible loss and imagines alternative trajectories toward repair.
 - title: 波及效果 ; Ripple Effect
+  entry: ji-ripple-effect
   year: 2026
   authors:
   - Hyunjoo Ji
@@ -504,6 +556,7 @@ online_works:
   - The work explores these interconnected processes of influence and response as a kind of ripple effect between people. Through the interaction of sound, resonance, and transformation, it considers how an initial gesture can extend beyond itself, alter what surrounds it, and leave traces that continue to unfold.
   - Within these ripples of relationship and influence, what do we perceive, and what do we choose to carry with us?
 - title: Fractured
+  entry: laidler-fractured
   authors:
   - Mansell Laidler
   institution: University of New England
@@ -514,6 +567,7 @@ online_works:
   - The live performance features drums and bass played in real-time, resisting the temptation toward complete automation or pre-determined structure. This human element—spontaneous, responsive, embodied—stands in dialogue with the algorithmic processing of looped material, creating a tension between control and chance, intention and accident. It is this resistance to fixed form that allows the piece to authentically reflect the ongoing negotiation between who I was, who I am, and who I am becoming.
   - For those who have experienced military service, the transition to civilian life often fractures the frameworks through which identity was constructed. Add to this the compounding effects of service-related health conditions, and identity becomes something that must be continually reframed, reassembled, and resisted—not passively accepted. Fractured is an improvised, experimental work that resists neat resolution, instead embracing the messy, generative potential of fragmentation itself.
 - title: Scattered Resonance for iPad and Kyma
+  entry: li-scattered-resonance-ipad
   year: 2025
   authors:
   - Tao Li
@@ -524,6 +578,7 @@ online_works:
   - 'This piece derives inspiration from a metaphorical interpretation of physical principles established by quantum mechanics. “Scattering” describes the interaction of particles as they collide, disperse, and transform within a field of probability, while “resonance” refers to the synchronous vibration of energy—interpreted in perceptual and psychological terms as the continuation and reflection of experience. These ideas are transposed into a sonic context: the sounds originate from fragments of my everyday acoustic environment and compositional techniques explore their collision, dispersion, and transformation. The correspondence between sound and experience reveals parallel dynamics in how memory is constructed from fragmented experiences moving through time and consciousness.'
   - Each sonic fragment becomes a broken resonance of memory drifting across temporal and spatial dimensions, briefly coherent before dissolving into silence. What remains are not particles in collision, but traces of acoustic probability; the residual vibration of presence itself.
 - title: 'Dream Voyager: A Pilgrim of the Infinite'
+  entry: lin-dream-voyager-pilgrim
   authors:
   - Yi-Cheng (Zoe) Lin
   institution: National Taiwan Normal University
@@ -537,6 +592,7 @@ online_works:
   - 'Structurally, the work mirrors the Taiji diagram, tracing a symmetrical passage between ascent and descent, dream and awakening, inner consciousness and outer reality. Using Ambisonic spatial techniques, sound moves three-dimensionally: ascending with the soul, drifting through ocean currents, and expanding freely within the cosmic field.'
   - Although the work possesses a cinematic sense of space and narrative, it is entirely independent of visual imagery. Every image and emotional detail emerges through listening alone, allowing sound itself to become a complete sensory journey.
 - title: Light and Dust ( 和光同尘 )
+  entry: lin-light-dust
   authors:
   - Yujia Lin
   institution: Communication University of China
@@ -548,6 +604,7 @@ online_works:
   - The work moves from fragmentation towards gathering and transformation. Dust becomes both a sign of material decay and a medium through which form can return. By placing Dunhuang-inspired imagery within a computational audiovisual environment, Light and Dust explores the tension between physical weathering and digital continuity, and asks whether cultural memory can persist not by remaining unchanged, but by repeatedly taking on new forms.
   - The submitted version is a fixed-media audiovisual work of approximately 3 minutes 57 seconds.
 - title: '숨비소리 (Sumbisori): Breath After Water'
+  entry: lin-sumbisori-breath-after
   authors:
   - Yujia Lin
   institution: Communication University of China
@@ -559,6 +616,7 @@ online_works:
   - 'The work moves through states of descent, pressure, collective pulse, rupture and return. Breath is treated less as an illustrated object than as a system of forces: restraint and release, compression and expansion, endurance and resurfacing. Through this translation, the physical act of breathing becomes a carrier of memory, labour, danger and resilience.'
   - Sumbisori asks how an embodied acoustic gesture can persist when detached from literal representation, and how sound can generate a visual experience of pressure, motion and return.
 - title: Syntax on Strike
+  entry: majumder-syntax-strike
   year: 2026
   authors:
   - Sanjay Majumder
@@ -573,6 +631,7 @@ online_works:
   - The title imagines syntax itself withdrawing its labor. Familiar musical relationships remain present, but they stop delivering the outcomes expected of them. In this way, the work responds to cultures of automatic completion, recommendation, repetition, and instant recognizability. Rather than rejecting structure, Syntax on Strike asks whether musical coherence can survive without obedience.
   - The ending returns toward the front, but it does not restore the opening grammar. What remains is neither resolution nor collapse, but a phrase whose continuation has not already been decided.
 - title: In Between
+  entry: mastela-between
   authors:
   - Wiktor Mastela
   institution: National and Kapodistrian University of Athens
@@ -582,6 +641,7 @@ online_works:
   - 'Structured as a non-linear, unpredictable radio transmission, the piece explores the tension between cultural identity, historical memory, and the overwhelming "white noise" of modern communication. The composition weaves industrial drones with an absurd collage of global sound fragments: excerpts from a Charlie Chaplin film, a vibrant Chinese festival, a Korean news broadcast, a sacred Byzantine choir, and localized radio signals from a village in Greek Macedonia (and various other elements). Amidst this collision, a surreal piano accompaniment emerges alongside the historic Soviet announcement of Yuri Gagarin’s space launch. Rather than offering a passive listening experience, the work intentionally instills an underlying sense of anxiety, subtle fear, and irritation. The relentless flux of ambiguous information creates a tragico-comic rift for the listener, who finds themselves trapped in an absurd, suffocating stream of consciousness.'
   - 'The piece attempts to resolve this tension by abruptly stripping away the artificial signals and retreating into the organic space of a park''s natural field recording—offering a moment of stillness, release, and potential Catharsis. et, this moment of release poses a fundamental question: Yet, it poses a haunting question: Is this ultimate liberation genuine, or is it merely a fleeting illusion? As the natural atmosphere settles, a subtle, lingering glitch disrupts the quiet, leaving the listener in an ambiguous space between natural refuge and the inescapable echo of the digital world.'
 - title: Post-Hyperreal Landscape
+  entry: oda-post-hyperreal-landscape
   year: 2026
   authors:
   - Masafumi Oda
@@ -595,6 +655,7 @@ online_works:
   - 'The work resists the conventional audiovisual hierarchy in which music becomes subordinate to visual storytelling. It also resists the demand for synthesis: heterogeneous media are not resolved into a single coherent reality. Meaning instead emerges through their continuous negotiation, divergence, and mutual transformation.'
   - Post-Hyperreal Landscape proposes an audiovisual ecology in which reality is neither singular nor fixed, but continually produced through the coexistence of autonomous perceptual systems.
 - title: Post-Hyperreal Landscape Ⅲ
+  entry: oda-post-hyperreal-landscape-iii
   year: 2026
   authors:
   - Masafumi Oda
@@ -616,6 +677,7 @@ online_works:
   - The documentary footage used in the work was recorded by my wife using her smartphone. It documents a real but very limited local disaster-related event. The damage was highly limited, and the event did not become a subject of news coverage.
   - No graphic injuries, identifiable victims, or large-scale devastation are shown. I have permission from the person who recorded the footage to use it in the artwork. Because the material nevertheless documents a real event, I recognize the need to treat it with care. The footage is not intended to sensationalize the event or to represent the experience of victims. Instead, it functions as a fragment of everyday documentary reality that is placed alongside computational, performative, and sonic realities.
 - title: Post-Hyperreal Volcano
+  entry: oda-post-hyperreal-volcano
   year: 2026
   authors:
   - Masafumi Oda
@@ -629,6 +691,7 @@ online_works:
   - Importantly, this instability does not progress toward a simple state of collapse. Fear oscillates rather than continuously increasing, repeatedly interrupting the accumulation of faith. A harmonious state therefore remains structurally possible while becoming phenomenologically inaccessible.
   - 'The work resists the conventional audiovisual model in which image and sound are synchronised into a unified experience. Instead, it proposes a condition in which autonomous realities coexist, interfere, and continually become otherwise while remaining irreducible to one another. The act of viewing is consequently not neutral: presence becomes a force that transforms the conditions under which the work exists.'
 - title: turbulence of time Ⅴ
+  entry: oda-turbulence-time-v
   year: 2026
   authors:
   - Masafumi Oda
@@ -643,6 +706,7 @@ online_works:
   - 'I describe this approach as a “subtraction of media”: concepts that might normally be externalised through visual or interactive media are instead internalised as musical operations. Turbulence, gravity, spatial movement, and computational interaction are not effects added to music, but conditions through which the music emerges.'
   - The work therefore proposes a form of resistance in which computation does not serve to visualise or supplement music, but becomes a generative structure of sound itself.
 - title: Automaton
+  entry: oehlers-automaton
   year: 2026
   authors:
   - Paul Oehlers
@@ -655,6 +719,7 @@ online_works:
     as the beginning.
   - The sounds were recorded either in the studio or at the location of the mechanical device by the composer. The only composed music (the brief music on the record player) was played and recorded by the composer. The machines were all assembled in a digital audio workstation and effects such as resonant filtering were added.
 - title: Langue 0
+  entry: park-langue-0
   year: 2026
   authors:
   - Seunghyeon Park
@@ -666,6 +731,7 @@ online_works:
   - 'Sperm whale communication is built from codas: short, stereotyped sequences of clicks, classified by the number of clicks and the intervals between them (ICI, inter-click interval). Research has shown that this repertoire forms a combinatorial system of four quasi-independent parameters—rhythm, tempo (the overall duration of a coda), ornamentation (extra clicks appended to a coda), and rubato (the gradual variation of tempo across successive coda exchanges) —and recent work suggests that the clicks themselves carry vowel-like spectral colors, exchanged much as vowels are in human speech.'
   - 'This piece unfolds that structure not as a means of conveying information, but as an abstracted musical language. Six channels are six whales, each keeping its own tempo signature. A single material—the click—travels the whole span of auditory perception: repeated slowly it is a word; faster, a rhythm; faster still, past the threshold of fusion, it melts into pitch and timbre. Only the creak, the whale''s hunting sound, stands outside the grammar—the point where language ends. The work asks how parole—individual acts of utterance—can arise within a musical langue.'
 - title: Falls/Chuttes - Winter
+  entry: pocius-falls-chuttes-winter
   authors:
   - Kasey Pocius
   - VK Preston
@@ -677,6 +743,7 @@ online_works:
   - Winter is one movement of “Falls” an ongoing research creation project that follows the course of the waters of the Rideau River, tracing intergenerational practices of care elaborated through improvisation.
   - Falls / Chuttes is a large-scale digital installation exploring grief, caregiving, and the COVID-19 long-term care crisis through the landscape of Ottawa’s Rideau Falls. Combining 4K video, immersive sound, poetry, and photography, the work brings personal and ecological memory into dialogue with questions of how we care for one another in times of collective crisis. Across four seasonal chapters, the falls are experienced through shifting perspectives, from ice and flowing water to underwater and vertiginous views, creating a space for mourning, respite, and reflection. Rooted in VK Preston’s experience of caring for their father during the pandemic, the work also explores intergenerational memory, resilience, and the systems that shape how we understand aging, dependence, and care.
 - title: Life moves quickly // Life moves slowly
+  entry: pocius-life-moves-quickly
   year: 2025
   authors:
   - Kasey Pocius
@@ -687,6 +754,7 @@ online_works:
   abstract:
   - I’m often taken by how quickly life moves these days. However, when I’m feeling things in the moment, things often feel like they crawl. There’s joy in this, in the small details of a daily walk, in the warmth of the sunshine between the big things, in getting lost in a synthesizer patch. This piece plays with the contrast of two winding structures, a quickly paced digital synthesis in contrast to slow-moving analog synthesis controlled by soundscape recordings. Loosely inspired by a couplet from Louise Moyes’ docu-dance “The Comedy of Care”.
 - title: What Are You Listening to?
+  entry: thetrasakti-what-are-you
   authors:
   - Brigitta Thetrasakti
   - Bryan Simarmata
@@ -694,6 +762,7 @@ online_works:
   - What Are You Listening to? is an interactive sound installation that explores how social media shapes perception through the psychological phenomenon of negativity bias, the tendency to pay greater attention to negative information than positive information. Inspired by everyday observations of people constantly engaging with their smartphones, the project questions how prolonged exposure to algorithmically curated content influences attention, emotions, and perspectives, particularly among adolescents and young adults. Using recent Indonesian news, smartphone notifications, vibrations, and participant interaction, the installation transforms digital experiences into an evolving audiovisual environment in which negative news gradually dominates the soundscape as participants move closer to the smartphone, reflecting how social media algorithms amplify emotionally charged content while positive information becomes less noticeable. Rather than criticizing technology itself, the work encourages
     audiences to reflect on their own media consumption habits and listening choices through an embodied and participatory experience, inviting them to consider how social media influences perception, emotion, and attention in contemporary digital life.
 - title: Latentscape n.3
+  entry: sevilgen-latentscape-n-3
   year: 2026
   authors:
   - Serkan Sevilgen
@@ -704,6 +773,7 @@ online_works:
   abstract:
   - 'This work uses machine learning and signal decomposition to process ambient urban soundscapes, transforming the layered, noisy, and unpredictable acoustic environment of the city into source material for electric guitar-driven electroacoustic composition. Each soundwalk recording is first processed with STN (Sinusoidal, Transient, Noise) analysis. Decomposed signals are then passed through pre-trained RAVE (Real-time Audio Variational autoEncoder, IRCAM) model for timbre transfer: the encoder retains the temporal and spectral morphology of the input, while the decoder reconstructs the signal using the timbral characteristics of the electric guitar sounds.'
 - title: (_)apple_&_(_)cheese
+  entry: shin-apple-cheese
   year: 2026
   authors:
   - Yehun Shin
@@ -714,6 +784,7 @@ online_works:
   - This piece was inspired by Morton Subotnick's Silver Apples of the Moon. I was reminded of a cartoon I watched as a child that said “the moon is made of cheese,” so I replaced the moon in the original title with cheese.
   - If Subotnick was representing Silver Apples, I was thinking about what kind of apple I could represent, and the title is written with an (_) to keep the possibilities open.
 - title: Four Hours
+  entry: shin-four-hours
   year: 2026
   authors:
   - Yein Shin
@@ -728,13 +799,16 @@ online_works:
   - Section B introduces intentional gaps into long duration granular sounds, creating a sense of interruption. A new metallic sound source is added midway, producing contrasting and shifting atmospheres. Millisecond-scale sound fragments are also arranged successively, creating a connected texture despite their physical discontinuity. These elements accumulate toward a climax before transitioning abruptly into Section C.
   - Section C recombines the sonic characteristics and techniques of the previous sections. With the climax already reached, reduced volume and refined textures emphasize resolution.
 - title: Étude
+  entry: tipei-etude
   authors:
   - Sever Tipei
 - title: DEVIL'S CIRCUIT
+  entry: choi-devil-s-circuit
   authors:
   - Wonseok Choi
 online_papers:
 - title: 'ERROR//PULSE: NO-INPUT FEEDBACK, PREDICTIVE UNCERTAINTY, AND PRESENT- MOMENT LISTENING'
+  entry: damiani-error-pulse-no
   authors:
   - Alessia Damiani
   institution: Conservatory "G. Verdi", Milan
@@ -742,6 +816,7 @@ online_papers:
   - 'This paper presents Error//Pulse, a solo performance built from no-input mixing, in which a mixing console’s own outputs are routed back into its inputs to form a closed circuit that generates sound exclusively from its own electrical error, with no external source and no fixed melodic or harmonic material. During performance, fragments of this signal are additionally sampled and processed live through a digital audio workstation, giving the otherwise memory-less circuit a second, temporary memory that does not persist beyond the individual performance. The paper reads this practice through two theoretical lenses: predictive-processing accounts of auditory cognition, in which perception is modelled as a continuous negotiation between expectation and prediction error, and mindfulness-based accounts of non- judgemental, present-moment attention. Read together, these lenses reframe the piece as a case study in composition understood not as the direct shaping of sonic material, but as the
     design of a system’s behavioural limits: a framing that resonates with current debates on the compositional use of artificial intelligence as a designed, authorially responsible system rather than an autonomous creative agent. The performer’s role is correspondingly reframed from player to regulator, a calibrator of thresholds within a circuit that remains genuinely unpredictable.'
 - title: The effectiveness of the Decibel Scoreplayer as medium for telematic performance
+  entry: vickery-effectiveness-decibel-scoreplayer
   authors:
   - Lindsay Vickery
   - Cat Hope
@@ -752,6 +827,7 @@ online_papers:
   - The Decibel Scoreplayer is an application for the network-synchronised presentation of musical scores and audio on devices developed by members of the Decibel New Music Ensemble and initially coded by Aaron Wyatt. It was conceived as a platform for coordinating the reading of scores, in particular graphic and non-standard notation in rehearsal and performance. In 2016, the ScorePlayer introduced networking over Wide Area Network (WAN) via OSC. Together with a number of other capabilities - an expanding range of score paradigms (including the flexible Canvas Mode that allows a computer on the network to send score drawing commands in realtime), synchronised embedded audio, computer interoperability and expansion to both desktop computers and Android devices - this transformed the Scoreplayer into a potent medium for the performance of telematic music.
   - 'This presentation reports on practical explorations of the App as a medium for telematic rehearsal and performance by members of Decibel New Music Ensemble. It aims to evaluate the Scoreplayer’s current capabilities in the context of some of the particular requirements of telematic performance: latency, synchronisation, telepresence, score fidelity and the practicalities of distributed performance management.'
 - title: 'Meaning, Source, And Sound: A Cue-availability Heuristic for Listening-mode Interruption and Re-entry'
+  entry: zhang-meaning-source-sound
   authors:
   - Junchang Zhang
   - Jingrui Han
