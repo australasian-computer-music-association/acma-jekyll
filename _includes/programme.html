@@ -6,12 +6,27 @@ Day headings are <h3>, for a page that puts this under "## Programme".
 Abstracts come from _data/abstracts/<id>.yml when there is one: an item, or a
 session without items (a keynote, an installation), gets the entry whose `key`
 is its title slugified. Its online works and papers get a section at the end.
+An abstracts entry with `entry: <slug>` links the title to that item's page in
+the year's proceedings (_contributions/ACMCYYYY-proceedings/<slug>.md).
+Once the page's `end_date` has passed, the introduction says the programme is
+final, not that it may change.
 {%- endcomment -%}
 {%- assign prog = site.data.programme[include.id] -%}
 {%- assign abs = site.data.abstracts[include.id] -%}
+{%- assign entry_base = include.id | upcase | prepend: "/proceedings/" | append: "-proceedings/" -%}
+{%- assign ended = false -%}
+{%- if page.end_date -%}
+{%- assign day_after = page.end_date | date: "%s" | plus: 86400 -%}
+{%- assign now = site.time | date: "%s" | plus: 0 -%}
+{%- if now > day_after %}{% assign ended = true %}{% endif -%}
+{%- endif -%}
 {%- if prog %}
+{%- if ended %}
+<p>Parallel sessions are listed under the same time slot, each with its room. This is the final programme, from <a href="{{ prog.source }}">the organisers' timetable</a> as it stood after the conference.</p>
+{%- else %}
 <p>Parallel sessions are listed under the same time slot, each with its room. <a href="{{ prog.source }}">Latest schedule</a> (the organisers' timetable).</p>
 <p class="meta">The programme may change before and during the conference. Last updated {{ prog.updated | date: "%-d %B %Y" }}.</p>
+{%- endif %}
 <nav class="programme-days"><ul>
 {%- for day in prog.days %}<li><a href="#programme-{{ day.date }}">{{ day.label }}</a></li>{% endfor -%}
 </ul></nav>
@@ -23,13 +38,16 @@ is its title slugified. Its online works and papers get a section at the end.
 <div class="programme-sessions">
 {%- for s in slot.sessions %}
 <div class="programme-session{% if s.break %} break{% endif %}">
-<p class="programme-title"><strong>{{ s.title | escape }}</strong>{% if s.kind %} <span class="meta">({{ s.kind | escape }})</span>{% endif %}</p>
+{%- assign a = nil -%}
+{%- unless s.items %}{% if abs %}
+{%- assign key = s.title | slugify -%}
+{%- assign a = abs.programme | where: "key", key | first -%}
+{%- endif %}{% endunless %}
+<p class="programme-title"><strong>{% if a.entry %}<a href="{{ a.entry | prepend: entry_base | append: ".html" | relative_url }}">{{ s.title | escape }}</a>{% else %}{{ s.title | escape }}{% endif %}</strong>{% if s.kind %} <span class="meta">({{ s.kind | escape }})</span>{% endif %}</p>
 {%- if s.room or s.chair %}
 <p class="meta">{% if s.room %}{{ s.room | escape }}{% endif %}{% if s.room and s.chair %} · {% endif %}{% if s.chair %}Chair: {{ s.chair | escape }}{% endif %}</p>
 {%- endif %}
 {%- unless s.items %}{% if abs %}
-{%- assign key = s.title | slugify -%}
-{%- assign a = abs.programme | where: "key", key | first -%}
 {%- if a %}{% assign own = a.title | slugify %}{% if own == key %}{% include abstract.html a=a %}{% else %}{% include abstract.html a=a show_title=true %}{% endif %}{% endif -%}
 {%- endif %}{% endunless %}
 {%- for n in s.notes %}
@@ -38,13 +56,15 @@ is its title slugified. Its online works and papers get a section at the end.
 {%- if s.items %}
 <ul class="programme-items">
 {%- for i in s.items %}
-<li><span class="programme-item-time">{{ i.time }}</span> <div>{% if i.authors %}{{ i.title | escape }} <span class="meta">– {{ i.authors | array_to_sentence_string: "and" | escape }}</span>{% else %}<span class="meta">{{ i.title | escape }}</span>{% endif %} <span class="meta">({{ i.minutes }} min)</span>
-{%- if i.note %} <span class="meta">{{ i.note | escape }}</span>{% endif %}
+{%- assign a = nil -%}
 {%- if abs and i.authors %}
 {%- assign key = i.title | slugify -%}
 {%- assign a = abs.programme | where: "key", key | first -%}
+{%- endif %}
+<li><span class="programme-item-time">{{ i.time }}</span> <div>{% if i.authors %}{% if a.entry %}<a href="{{ a.entry | prepend: entry_base | append: ".html" | relative_url }}">{{ i.title | escape }}</a>{% else %}{{ i.title | escape }}{% endif %} <span class="meta">– {{ i.authors | array_to_sentence_string: "and" | escape }}</span>{% else %}<span class="meta">{{ i.title | escape }}</span>{% endif %} <span class="meta">({{ i.minutes }} min)</span>
+{%- if i.note %} <span class="meta">{{ i.note | escape }}</span>{% endif %}
 {%- if a %}{% include abstract.html a=a %}{% endif -%}
-{%- endif %}</div></li>
+</div></li>
 {%- endfor %}
 </ul>
 {%- endif %}
@@ -63,7 +83,7 @@ is its title slugified. Its online works and papers get a section at the end.
 <h4>Audio and video works</h4>
 <ul class="programme-online">
 {%- for a in abs.online_works %}
-<li>{{ a.title | escape }}{% if a.year %} ({{ a.year }}){% endif %} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a %}</li>
+<li>{% if a.entry %}<a href="{{ a.entry | prepend: entry_base | append: ".html" | relative_url }}">{{ a.title | escape }}</a>{% else %}{{ a.title | escape }}{% endif %}{% if a.year %} ({{ a.year }}){% endif %} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a %}</li>
 {%- endfor %}
 </ul>
 {%- endif %}
@@ -71,7 +91,7 @@ is its title slugified. Its online works and papers get a section at the end.
 <h4>Papers</h4>
 <ul class="programme-online">
 {%- for a in abs.online_papers %}
-<li>{{ a.title | escape }} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a label="Abstract" %}</li>
+<li>{% if a.entry %}<a href="{{ a.entry | prepend: entry_base | append: ".html" | relative_url }}">{{ a.title | escape }}</a>{% else %}{{ a.title | escape }}{% endif %} <span class="meta">– {{ a.authors | array_to_sentence_string: "and" | escape }}</span>{% include abstract.html a=a label="Abstract" %}</li>
 {%- endfor %}
 </ul>
 {%- endif %}

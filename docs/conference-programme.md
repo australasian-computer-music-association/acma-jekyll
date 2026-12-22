@@ -30,7 +30,9 @@ the Actions tab). When the sheet has changed, it opens or updates a pull
 request on the `programme-update` branch. Its description lists anything the
 script thinks is wrong, such as an item time outside its session. Check the
 diff and merge it to publish. Once a conference's `end_date` has passed, the
-workflow skips it.
+workflow skips it, and the page calls the programme final instead of saying it
+may change. To pick up edits the organisers make after the conference, run
+`python3 scripts/fetch_programme.py acmc2026` by hand and open a PR.
 
 Don't edit `_data/programme/*.yml` by hand: the next run overwrites it. Ask
 the organisers to fix the sheet instead.
@@ -61,6 +63,10 @@ matching the item's title slugified against the entry's `key`; a session with
 no items (a keynote, an installation) is matched on its own title. Entries
 under `online_works` and `online_papers` are listed in an "Online works and
 papers" section after the last day.
+
+Once the year's proceedings entries exist (`_contributions/ACMCYYYY-proceedings/`),
+give each abstracts entry `entry: <slug>`, and the programme links the item's
+title to its proceedings page.
 
 Unlike the programme, this file is edited by hand: when the organisers' text
 changes, update the entry. If a programme title changes in the sheet, update
