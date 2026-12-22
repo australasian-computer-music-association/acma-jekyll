@@ -39,7 +39,9 @@ The former acma-l listserv was hosted by Waikato University September 1999 to Ju
 
 [ACMA-Maillist-Archive\_2000-09\_2019-06.zip]({% link assets/archives/ACMA-Maillist-Archive_1999-09_2019-06.zip %})
 
-From 2019-2023 a new acma-l listserv was hosted with a commercial provider primarily to distribute calls for papers and meeting notifications.
+From 2019-2023 a new acma-l listserv was hosted with a commercial provider primarily to distribute calls for papers and meeting notifications. Its archive survives only for its first weeks, 22 June to 18 July 2019 (32 messages, including the list's setup and TENOR/ACMC 2019 notices), recovered from the old web host's backups. As in the earlier archive, email addresses are shortened, and phone numbers have been removed:
+
+[ACMA-Maillist-Archive\_2019-06\_2019-07.zip]({% link assets/archives/ACMA-Maillist-Archive_2019-06_2019-07.zip %})
 
 ## Friends and Associates
 
