@@ -13,7 +13,7 @@ publications.
 
 ### **Executive:**  
 
-- **President:** Mark Oliviero <president@computermusic.org.au>  
+- **President:** Mark Oliveiro <president@computermusic.org.au>  
 - **Vice President:** Bridget Johnson <vicepresident@computermusic.org.au>  
 - **Treasurer:** Vincent Giles <treasurer@computermusic.org.au>  
 - **Secretary:** [Charles Martin](https://comp.anu.edu.au/people/charles-martin/)
