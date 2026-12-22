@@ -22,6 +22,26 @@ and the original stays in an HTML comment so it can be searched for later:
 
 To list them all: `grep -rn "dead link\|original link, dead\|image lost" --include=*.md .`
 
+Image links whose full-size originals were recovered later carry `<!-- original link: URL (full-size file recovered from the 2022 hosting backup) -->`.
+
+## Recovered from the old host's backups (December 2026)
+
+Backups of the old cPanel hosting account (2020, 2022 and 2023) are kept privately by
+Charles Martin. They hold the WordPress database and `/media/` uploads.
+
+- The 18 full-size WordPress images once listed below as lost were all in the backups, and
+  were already in `assets/images/` under their original names. The image links now point at
+  the local originals, and the comments read `original link: … (full-size file recovered
+  from the 2022 hosting backup)`.
+- `history.md` (past committees, ACMA CDs of 2004 and 2007, JTTP 2010, *Pacifica*) draws on
+  the WordPress committee-page revisions, the old static site's `cd2004.html` and
+  `comp.html`, the AGM minutes and the mailing-list archive.
+- Not brought in: the ACMC 2014 submission system database (unpublished submissions), the
+  officer mailboxes and membership orders (private records), the ACMA Twitter feed, and the
+  computermusic.org.au Mailman archive for June–July 2019 (members-only).
+- The backups contain no copy of the ACMC 2014 Friday 5:15pm concert PDF, the 2018
+  templates zip, the Perth banner or the ACMC 2003 volume.
+
 ## Recovered from the Internet Archive into this repo
 
 Downloaded in October 2026 (raw files via `https://web.archive.org/web/<timestamp>id_/<url>`),
@@ -88,7 +108,6 @@ proceedings and the plan for them, see `proceedings-status.md`.
 | ACMC 2013 | #ICMC2013 tweet archive page | `http://acma.asn.au/icmc-2013/icmc2013tweets/` |
 | ACMC 2018 | 2018 submission templates | `http://www.computermusic.org.au/ACMC-Templates.zip` |
 | 2013 news post | Perth banner image | `/assets/images/perth-city-sunset-870x230.jpg` |
-| 2013–2018 news posts | 18 full-size originals of images whose thumbnails survive | `http://computermusic.org.au/media/…`, `http://acma.asn.au/media/…` |
 | Community, Links | University programme pages that have moved (QUT, Waikato, Western Sydney); unlinked rather than archived | see comments in `community.md` and `links.md` |
 
 ## Links the checker can't verify
