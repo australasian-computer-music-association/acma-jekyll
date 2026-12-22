@@ -15,6 +15,8 @@ The conference serves as a forum for the members' activites, music and research.
 ACMA [online communities]({% link community.md %}) including social media and mailing lists are also available for anyone to participate in. 
 In addition, locally organised events such as concerts and seminars are sometimes held.
 
+The association's [history]({% link history.md %}) page lists past committees, and the CDs and competitions ACMA has run.
+
 ACMA is a regional organisation, and as such the majority of ACMA's membership live in Australia and New Zealand. Although ACMA has no formal ties with other associations, other related regional organisations include the Canadian Electroacoustic Community (CEC), the Sonic Arts Network in the UK, Society for Electroacoustic Music (SEAMUS) in the North America, and the International Computer Music Association (ICMA).
 
 Australasian Computer Music Association Incorporated

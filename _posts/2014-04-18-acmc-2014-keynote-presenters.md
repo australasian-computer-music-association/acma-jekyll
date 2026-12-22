@@ -11,7 +11,7 @@ redirect_from:
 
 We are proud to announce our keynote presenters for ACMC 2014:
 
-![Barry Conyngham](/assets/images/Barry_Conyngham.jpg "Barry Conyngham")<!-- dead link to full-size original (WordPress-era upload, lost): http://computermusic.org.au/media/2014/04/Barry_Conyngham.jpg -->**Professor Barry Conyngham A.M.**
+![Barry Conyngham](/assets/images/Barry_Conyngham.jpg "Barry Conyngham")<!-- original link: http://computermusic.org.au/media/2014/04/Barry_Conyngham.jpg (full-size file recovered from the 2022 hosting backup) -->**Professor Barry Conyngham A.M.**
 
 Australian composer Barry Conyngham A.M. (Order of Australia), MA (Hons) Syd., DMus Melb., studied with Peter Sculthorpe and Toru Takemitsu.
 
@@ -25,7 +25,7 @@ He has been involved with a number of arts organisations including the World Mus
 
  
 
-![DJSpooky](/assets/images/DJSpooky-222x300.jpeg "DJSpooky")<!-- dead link to full-size original (WordPress-era upload, lost): http://computermusic.org.au/media/2014/04/DJSpooky.jpeg -->**Paul D. Miller (aka DJ SPOOKY That Subliminal Kid)**
+[![DJSpooky](/assets/images/DJSpooky-222x300.jpeg "DJSpooky")](/assets/images/DJSpooky.jpeg)<!-- original link: http://computermusic.org.au/media/2014/04/DJSpooky.jpeg (full-size file recovered from the 2022 hosting backup) -->**Paul D. Miller (aka DJ SPOOKY That Subliminal Kid)**
 
 Born in 1970 in Washington D.C., Paul D. Miller is an artist, writer, and musician working in New York. Miller is best known under the moniker of his "constructed persona" as "DJ Spooky That Subliminal Kid.”
 

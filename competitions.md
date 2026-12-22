@@ -10,6 +10,8 @@ description: "Composition competitions run by the Australasian Computer Music As
 No competitions active at present.  
 (29th Nov 2018)
 
+Past competitions, including *Jeu de temps / Times Play* 2010 with the Canadian Electroacoustic Community, and ACMA's compilation CDs are listed on the [history]({% link history.md %}) page.
+
 * * *
 
 ## **ACMA Composition Competition 2013**

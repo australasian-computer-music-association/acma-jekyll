@@ -36,6 +36,8 @@ publications.
 - Sze Tsang (WA rep)
 
 
+Past committees since 2001 are listed on the [history]({% link history.md %}) page.
+
 ## ACMA Constitution  
 
 [Rules of the Australasian Computer Music Association Incorporated]({% link assets/minutes/ACMA_constitution.pdf %}) - Revised July 1999
