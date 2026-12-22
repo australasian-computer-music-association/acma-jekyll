@@ -37,8 +37,10 @@ Charles Martin. They hold the WordPress database and `/media/` uploads.
   the WordPress committee-page revisions, the old static site's `cd2004.html` and
   `comp.html`, the AGM minutes and the mailing-list archive.
 - Not brought in: the ACMC 2014 submission system database (unpublished submissions), the
-  officer mailboxes and membership orders (private records), the ACMA Twitter feed, and the
-  computermusic.org.au Mailman archive for June–July 2019 (members-only).
+  officer mailboxes and membership orders (private records), and the ACMA Twitter feed.
+- The computermusic.org.au Mailman archive (22 June–18 July 2019, 32 messages; members-only
+  on the old host) is now `assets/archives/ACMA-Maillist-Archive_2019-06_2019-07.zip`, linked
+  from the Community page, with email addresses shortened and phone numbers removed.
 - The backups contain no copy of the ACMC 2014 Friday 5:15pm concert PDF, the 2018
   templates zip, the Perth banner or the ACMC 2003 volume.
 
