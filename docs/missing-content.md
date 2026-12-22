@@ -42,7 +42,8 @@ Charles Martin. They hold the WordPress database and `/media/` uploads.
   on the old host) is now `assets/archives/ACMA-Maillist-Archive_2019-06_2019-07.zip`, linked
   from the Community page, with email addresses shortened and phone numbers removed.
 - The backups contain no copy of the ACMC 2014 Friday 5:15pm concert PDF, the 2018
-  templates zip, the Perth banner or the ACMC 2003 volume.
+  templates zip (later found on Google Drive, see below), the Perth banner or the
+  ACMC 2003 volume.
 
 ## Recovered from the Internet Archive into this repo
 
@@ -60,6 +61,11 @@ checked to be complete, and linked from the conference pages.
 | `assets/archives/templates/ACMC-Templates-2011.zip` | `http://www.acma.asn.au/ACMC-Templates.zip` | 20110525225215 |
 | `assets/archives/templates/ACMC2009_Paper_Templates.zip` (the 2010 zip is byte-identical) | `http://www.acma.asn.au/ACMC2009_Paper_Templates.zip` | 20090912041956 |
 | `assets/images/Melbourne_Night_Panorama-1024x196.jpg` | `http://acma.asn.au/media/2014/03/…` | 20140904181137 |
+
+The ACMC 2018 submission templates (`http://www.computermusic.org.au/ACMC-Templates.zip`)
+have no archived copy. `assets/archives/templates/ACMC-Templates-2014.zip` comes from
+the ACMC 2018 folder on the ACMA Google Drive instead. Its files date from April 2014
+and differ slightly from the 2011 templates.
 
 Not copied, on purpose:
 
@@ -108,7 +114,6 @@ proceedings and the plan for them, see `proceedings-status.md`.
 |---|---|---|
 | ACMC 2014 | Friday 5:15pm concert programme PDF (the concert is listed on page 40 of `proceedings/ACMC2014-proceedings.pdf`) | `conference.acma.asn.au/ACMC2014-Concerts-Friday1715.pdf` |
 | ACMC 2013 | #ICMC2013 tweet archive page | `http://acma.asn.au/icmc-2013/icmc2013tweets/` |
-| ACMC 2018 | 2018 submission templates | `http://www.computermusic.org.au/ACMC-Templates.zip` |
 | 2013 news post | Perth banner image | `/assets/images/perth-city-sunset-870x230.jpg` |
 | Community, Links | University programme pages that have moved (QUT, Waikato, Western Sydney); unlinked rather than archived | see comments in `community.md` and `links.md` |
 
