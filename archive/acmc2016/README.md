@@ -17,5 +17,7 @@ days, times and performers of the 2016 creative works come from it.
 
 The Wayback Machine had no capture of this page when it was fetched, and
 attempts to save it there on 1 November 2026 failed (HTTP 523, then rate
-limited). The page loads jQuery and Selectize from cdnjs; everything else is
-inline.
+limited). The page loads jQuery and Selectize from cdnjs, and its own print
+stylesheet from `/css/print.css` on sched.com. That stylesheet wasn't
+captured, so this copy shows without Sched's layout; the schedule text is
+all in the HTML. The file is kept exactly as fetched.
