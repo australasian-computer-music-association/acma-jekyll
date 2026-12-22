@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk’s Rungler | Australasian Computer Music Association</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk’s Rungler" />
+<meta name="author" content="Pere Amengual-Gomila" />
+<meta property="og:locale" content="en_AU" />
+<meta name="description" content="[Format: 90-minute hands-on workshop. Requirements: Laptop with web browser, headphones. Zero install via WebAudio/Wasm hosted at https://pereamengual.github.io/acmc-2026-rungler/ ]. Mainstream DAWs and generative music tools…" />
+<meta name="twitter:description" property="og:description" content="[Format: 90-minute hands-on workshop. Requirements: Laptop with web browser, headphones. Zero install via WebAudio/Wasm hosted at https://pereamengual.github.io/acmc-2026-rungler/ ]. Mainstream DAWs and generative music tools…" />
+<link rel="canonical" href="https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html" />
+<meta property="og:url" content="https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html" />
+<meta property="og:site_name" content="Australasian Computer Music Association" />
+<meta property="og:image" content="https://computermusic.org.au/proceedings/ACMC2026-proceedings/assets/images/acmc2019-concert-e1618799441533.jpg" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-07T00:00:00+11:00" />
+<meta property="article:modified_time" content="2026-12-07T00:00:00+11:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://computermusic.org.au/proceedings/ACMC2026-proceedings/assets/images/acmc2019-concert-e1618799441533.jpg" />
+<meta name="twitter:title" content="From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk’s Rungler" />
+<meta name="twitter:site" content="@acma89" />
+<meta name="twitter:creator" content="@Pere Amengual-Gomila" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Pere Amengual-Gomila"},"dateModified":"2026-12-07T00:00:00+11:00","datePublished":"2026-12-07T00:00:00+11:00","description":"[Format: 90-minute hands-on workshop. Requirements: Laptop with web browser, headphones. Zero install via WebAudio/Wasm hosted at https://pereamengual.github.io/acmc-2026-rungler/ ]. Mainstream DAWs and generative music tools…","headline":"From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk’s Rungler","image":"https://computermusic.org.au/proceedings/ACMC2026-proceedings/assets/images/acmc2019-concert-e1618799441533.jpg","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://computermusic.org.au/assets/logos/acma-logo-square-black.png"},"name":"Pere Amengual-Gomila"},"url":"https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  
+  
+<meta name="citation_title" content="From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk&#39;s Rungler">
+<meta name="citation_author" content="Pere Amengual-Gomila">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="Proceedings of the Australasian Computer Music Conference 2026">
+<meta name="citation_publisher" content="Australasian Computer Music Association">
+<meta name="citation_abstract_html_url" content="https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html">
+<meta name="citation_language" content="en">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk's Rungler",
+  "url": "https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html",
+  "author": [{"@type": "Person", "name": "Pere Amengual-Gomila"}],
+  "datePublished": "2026-12-07",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "Proceedings of the Australasian Computer Music Conference 2026",
+    "publisher": {"@type": "Organization", "name": "Australasian Computer Music Association"}
+  }
+}
+</script>
+  <link type="application/atom+xml" rel="alternate" href="https://computermusic.org.au/feed.xml" title="Australasian Computer Music Association" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/vendor/pico/pico.min.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/logos/logo@16.png">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/logos/logo@32.png">
+  
+  <link rel="icon" type="image/png" sizes="180x180" href="/assets/logos/logo@180.png">
+  
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/logos/logo@192.png">
+  
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/logos/logo@512.png">
+  
+  <link rel="apple-touch-icon" href="/assets/logos/logo@180.png">
+</head>
+<body class="layout-contribution">
+  <header class="container">
+    <nav aria-label="Main">
+      <ul>
+        <li>
+          <a class="logo" href="/">
+            <picture>
+              <source srcset="/assets/logos/acma-logo-square-white.svg" media="(prefers-color-scheme: dark)">
+              <img src="/assets/logos/acma-logo-square-black.svg" alt="Australasian Computer Music Association">
+            </picture>
+          </a>
+        </li>
+      </ul>
+      <ul>
+        
+        <li><a href="/about/">About</a></li>
+        
+        <li><a href="/news/">News</a></li>
+        
+        <li><a href="/chroma/">Chroma</a></li>
+        
+        <li><a href="/conferences/">Conference</a></li>
+        
+        <li><a href="/community/">Community</a></li>
+        
+        <li><a href="/committee/">Committee</a></li>
+        
+        <li><a href="/membership/">Membership</a></li>
+        
+        <li><a href="/search/">Search</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  
+
+  <main class="container">
+    <article class="content contribution">
+  <p class="meta contribution-kind">Workshop · <a href="/conferences/acmc2026/#review-process">Peer reviewed (abstract)</a></p>
+  <h1>From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk's Rungler</h1>
+  <p class="contribution-authors">Pere Amengual-Gomila</p>
+  <p class="meta">In <a href="/conferences/acmc2026/"><cite>Proceedings of the Australasian Computer Music Conference 2026</cite></a>, University of Queensland, Brisbane, Australia. Australasian Computer Music Association.</p>
+  <h2 class="abstract-heading">Abstract</h2>
+  <p>[Format: 90-minute hands-on workshop. Requirements: Laptop with web browser, headphones. Zero install via WebAudio/Wasm hosted at https://pereamengual.github.io/acmc-2026-rungler/ ]. Mainstream DAWs and generative music tools enforce rigid metric grids, scale quantization, and deterministic automation. In contrast, the late Dutch instrument designer Rob Hordijk—whose work is preserved by Biyi Amez (BiyiBlip Instruments)—pioneered the Rungler: an analog-digital hybrid circuit coupling dual oscillators, a CMOS shift register, and a passive DAC into chaotic feedback. This 90-minute hands-on workshop guides participants through an interactive browser environment (built in Gen~ and exported to WebAssembly via RNBO) exploring the organological evolution of non-linear modulation across progressive stages:</p>
+
+<p>Stage 0A: Continuous stochastic analog noise without temporal memory.</p>
+
+<p>Stage 0B: Clocked Sample &amp; Hold with a toggleable diatonic quantizer, demonstrating how scale grids domesticate uncorrelated randomness into conventional patterns.</p>
+
+<p>Stage 1: The Core Rungler. Manipulating frequency ratios and loop attenuation to trigger bifurcations and strange attractors on an integrated XY phase-space canvas, contrasting analog micro-variations with forced scale quantization.</p>
+
+<p>Stage 2: PWM Acoustic Generation via comparator interference.</p>
+
+<p>Stage 3: Exciter-Resonator synthesis driving the Twin Peak Filter to produce vocalic formants and chaotic auto-oscillation.</p>
+
+<p>Stage 4: The complete Blippoo Box architecture (dual cross-coupled Runglers and recursive feedback).</p>
+
+  <h2>How to cite</h2>
+  <p class="how-to-cite">Pere Amengual-Gomila. 2026. “From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk's Rungler.” In <cite>Proceedings of the Australasian Computer Music Conference 2026</cite>. University of Queensland, Brisbane, Australia: Australasian Computer Music Association. https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html</p>
+  <details>
+    <summary>BibTeX</summary>
+<pre><code>@misc{amengualgomila2026noise,
+  author = {Pere Amengual-Gomila},
+  title = {{From Noise to Chaos: Interactive Web-Audio Exploration of Hordijk&#39;s Rungler}},
+  howpublished = {ACMC 2026},
+  year = {2026},
+  publisher = {Australasian Computer Music Association},
+  address = {University of Queensland, Brisbane, Australia},
+  url = {https://computermusic.org.au/proceedings/ACMC2026-proceedings/amengualgomila-noise-chaos-interactive.html}
+}</code></pre>
+  </details>
+
+  <p><a href="/conferences/acmc2026/">← All of ACMC 2026</a></p>
+</article>
+
+  </main>
+
+  <footer class="container">
+    <small>&copy; Australasian Computer Music Association 2026</small>
+    <ul>
+      
+      <li><a href="https://twitter.com/acma89">Twitter</a></li>
+      
+      <li><a href="https://www.facebook.com/acma89">Facebook</a></li>
+      
+      <li><a href="https://www.instagram.com/aus_computer_music">Instagram</a></li>
+      
+      <li><a href="https://github.com/australasian-computer-music-association">GitHub</a></li>
+      
+      <li><a href="/feed.xml">RSS</a></li>
+      
+      <li><a href="/privacy/">Privacy</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
